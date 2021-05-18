@@ -7,18 +7,18 @@ De vraag van Joost was of het mogelijk was om iets met een Instagram chatbot te 
 bron: https://chatimize.com/nl/instagram-chatbot/
 
 # Onderzoek chatbots
-Javascript chatbot from scratch 
-https://www.youtube.com/watch?v=D_doogJln14
+**Javascript chatbot from scratch** <br>
+https://www.youtube.com/watch?v=D_doogJln14 <br>
 https://www.youtube.com/watch?v=-rejmmjSnHM 
 
-Chatbot met dialogflow en node.js
+**Chatbot met dialogflow en node.js** <br>
 https://www.youtube.com/watch?v=0NXqwT3Y09E 
 
-Chatbot API’s 
-https://watermelon.co/chatbot-api/ (betaald)
+**Chatbot API’s** <br>
+https://watermelon.co/chatbot-api/ (betaald) <br>
 https://www.futy.io/pricing/ (goedkoper, betaald)
 
-Taal van chatbot:
+**Taal van chatbot:** <br>
 https://rapidapi.com/community/api/urban-dictionary 
 Ideeën chatbots
 
