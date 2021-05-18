@@ -1,0 +1,24 @@
+# thunderboom
+**the world’s first record label for robots**
+
+Onderzoek
+De vraag van Joost was of het mogelijk was om iets met een Instagram chatbot te doen, maar met wat onderzoek te doen zijn wij erachter gekomen dat dit niet binnen de ‘regels’ valt van Instagram. Instagram heeft namelijk momenteel geen officiële API waarmee je chatbots op hun platform kan maken. Wat wel mogelijk is, is een Facebook Messenger chatbot verbinden met Instagram. Maar dit valt niet binnen onze expertise, dus is het nog even aankijken of we iets handmade willen maken, of verschillende API’s gebruiken of zelfs met een bestaand product gaan werken.
+
+bron: https://chatimize.com/nl/instagram-chatbot/
+
+# Onderzoek chatbots
+Javascript chatbot from scratch 
+https://www.youtube.com/watch?v=D_doogJln14
+https://www.youtube.com/watch?v=-rejmmjSnHM 
+
+Chatbot met dialogflow en node.js
+https://www.youtube.com/watch?v=0NXqwT3Y09E 
+
+Chatbot API’s 
+https://watermelon.co/chatbot-api/ (betaald)
+https://www.futy.io/pricing/ (goedkoper, betaald)
+
+Taal van chatbot:
+https://rapidapi.com/community/api/urban-dictionary 
+Ideeën chatbots
+
