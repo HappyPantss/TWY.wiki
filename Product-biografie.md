@@ -22,5 +22,5 @@ https://www.futy.io/pricing/ (goedkoper, betaald)
 https://rapidapi.com/community/api/urban-dictionary 
 Ideeën chatbots
 
-# Dialoflow
+# Dialogflow
 Dialogflow is een service van Google om een chatbot te maken die een bepaald doel van een klant kan vervullen. Dit doe je door vooraf aan te geven welke data van de gebruiker, die interacteerd met de chatbot, nodig is om het doel te vervullen. Die data kun je weer opslaan in een database.
