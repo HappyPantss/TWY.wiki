@@ -23,4 +23,4 @@ https://rapidapi.com/community/api/urban-dictionary
 Ideeën chatbots
 
 # Dialogflow
-Dialogflow is een service van Google om een chatbot te maken die een bepaald doel van een klant kan vervullen. Dit doe je door vooraf aan te geven welke data van de gebruiker, die interacteerd met de chatbot, nodig is om het doel te vervullen. Die data kun je weer opslaan in een database.
+Dialogflow is een service van Google om een chatbot te maken die een bepaald doel van een klant kan vervullen. Dit doe je door vooraf aan te geven welke parameters of data van de gebruiker nodig zijn om het doel te vervullen. Die data kunnen weer worden opgeslagen in een database.
