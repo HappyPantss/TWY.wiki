@@ -22,7 +22,7 @@ https://www.futy.io/pricing/ (goedkoper, betaald)
 https://rapidapi.com/community/api/urban-dictionary <br>
 Ideeën chatbots
 
-**Chatbot with voice from scratch**
+**Chatbot with voice from scratch** <br>
 https://youtu.be/qhkejsMdwsg <br>
 https://www.youtube.com/watch?v=hcvU0FSKWhQ
 
