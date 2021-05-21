@@ -28,3 +28,10 @@ https://www.youtube.com/watch?v=hcvU0FSKWhQ
 
 # Dialogflow
 Dialogflow is een service van Google om een chatbot te maken die een bepaald doel van een klant kan vervullen. Dit doe je door vooraf aan te geven welke parameters of data van de gebruiker nodig zijn om het doel te vervullen. Die data kunnen weer worden opgeslagen in een database. De vragen om die parameters te krijgen kun je zelf opstellen. Dat is wel handig maar omdat het eigenlijk niet een chatbot service is die bedoelt is om gesprekken met te voeren is het voor onze doeleinde toch niet heel handig om te gebruiken denk ik.
+
+# TWY's backstory
+https://transformer.huggingface.co/doc/gpt2-large/UyBLNllhPWAsRlzNdgFDHrHz/edit
+
+There once was a music artist from space.
+
+She was a genius, who played her own records for the first time on Earth.  She was called 'The Moongirl', and she sang from her space station. She lived on Mars for several months before becoming famous and then disappeared. But a lot of people on Earth found out about her because of her music and she continued to perform. Once 'The Moongirl' went back to Earth,  she was able to record again and play new songs from Mars. A lot of people became curious about her, but 'The Moongirl' still remained a mystery to them because she had no memories of her previous life.  One day she decided to record a new song on Earth to  see if she could remember anything about her past life . She created a computer program to play the songs back to her, but when it played the song back she found out that she couldn't remember anything about the song.
