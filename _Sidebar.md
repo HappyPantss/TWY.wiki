@@ -6,4 +6,6 @@
 
 # Research
 
+[Leerdoelen](https://github.com/HappyPantss/TWY/wiki/Leerdoelen)
+
 [Product Biografie](https://github.com/HappyPantss/TWY/wiki/Product-biografie)
