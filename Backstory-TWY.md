@@ -1,0 +1,5 @@
+https://transformer.huggingface.co/doc/gpt2-large/UyBLNllhPWAsRlzNdgFDHrHz/edit
+
+There once was a music artist from space.
+
+She was a genius, who played her own records for the first time on Earth.  She was called 'The Moongirl', and she sang from her space station. She lived on Mars for several months before becoming famous and then disappeared. But a lot of people on Earth found out about her because of her music and she continued to perform. Once 'The Moongirl' went back to Earth,  she was able to record again and play new songs from Mars. A lot of people became curious about her, but 'The Moongirl' still remained a mystery to them because she had no memories of her previous life.  One day she decided to record a new song on Earth to  see if she could remember anything about her past life . She created a computer program to play the songs back to her, but when it played the song back she found out that she couldn't remember anything about the song.
