@@ -15,9 +15,10 @@
 
 # Leerdoelen Sergio
 
-1. -
+1. Ik wil graag technisch beter worden in het gebruiken van frameworks. Om dit te kunnen bereiken ga ik in het project zoveel mogelijk van het framework gebruiken. Ik neem hier de tijd voor tot de beoordeling, ik kan namelijk stukken wat niet lukt, op een andere manier doen.
 
-1. -
+1. Ik zou graag wat meer naar de UI/ UX kant van een website willen kijken. UX/ UI is iets waar ik wat over geleerd heb bij CMD, dus deze skills kunnen mij helpen om hier beter in te worden, en misschien nieuwe dingen te bevinden. Ik werk hier net zoals het leren van de Frameworks, meteen aan zodra we starten met het prototypen, en liever al tijdens het schetsen van deze ideeën. 
 
-1. -
+1. Ik zou ook graag beter willen werken in een team. Dat iedereen zijn eigen projectjes krijgt, en hier aan werkt. Zodra de andere vragen heeft, kunnen zij altijd naar de andere toe komen. Om dit fijn te kunnen regelen, gaan we elke dag in call zitten, en aan elkaar vertellen wie wat gaat doen, en de kans geven om te vragen voor hulp.
+
 
