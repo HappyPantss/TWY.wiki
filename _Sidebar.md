@@ -10,7 +10,7 @@
 
 [Onderzoek Chatbots](https://github.com/HappyPantss/TWY/wiki/Onderzoek-Chatbots) 🤖
 
-# Iteraties
+# Design Keuzes
 
 [Backstory TWY](https://github.com/HappyPantss/TWY/wiki/Backstory-TWY) 🍼
 
