@@ -13,3 +13,11 @@
 
 1. In de meesterproef wil ik oefenen met een nieuw framework en het uitbreiden van mijn ervaring en kennis over frameworks. Dit is een belangrijke vaardigheid voor de front-end developers van nu.
 
+# Leerdoelen Sergio
+
+1. -
+
+1. -
+
+1. -
+
