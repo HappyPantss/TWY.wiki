@@ -18,11 +18,27 @@ Voor we het gingen uitwerken moesten we van Yuri de happy flow uitwerken van het
 
 # Wat is Flow.ai
 
-Flow
+Flow.ai is van origine een Nederlands bedrijf maar is inmiddels over genomen door Khonos. Met Articifial Intelligence en Machine Learning is het mogelijk om een geautomatiseerde chatbot te maken die voor verschillende doeleinden gebruikt kan worden, zoals een klantenservice of WhatsApp of Messenger bot.
+
+Op hun website kun je gratis een eigen bot maken die op verschillende platformen werkt zoals hierboven beschreven. Als je meer capaciteit wil moet je daarvoor wel betalen maar voor ons is het op dit moment genoeg. 
+
+De interface is erg gebruikersvriendelijk en je kunt verschillende acties van de gebruiker en de bot slepen op de plek die je wilt. Het werkt in de basis zo dat de gebruiker een input doet, een chatbericht, een button klik of een event dat getriggerd word. Dan reageerd de bot daar weer op door een antwoord terug te geven of een actie uit te voeren. 
 
 # Onze Flow
 
-![]()
+**Stap 1**
+![Stap1](https://i.imgur.com/V03epne.png)
+
+**Stap 2**
+![Stap2](https://i.imgur.com/C7B5jSk.png)
+
+**Stap 3**
+![Stap3](https://i.imgur.com/MeK1Erl.png)
+
+**Stap 4**
+![Stap4](https://i.imgur.com/8tQJK6S.png)
+
+In de eerste stap word de gebruiker gevraagd voor wie er een liedje gemaakt moet worden. Als de gebruiker dat heeft ingevuld word er een event getriggerd die weer door gaat naar een andere flow. Bij de tweede stap kan er worden gekozen voor het soort beat dat de gebruiker wil. Vandaar de drie mogelijke paden, of eigenlijk vier maar de vierde is bedoelt voor als de gebruiker iets invult wat de bot niet snapt. Als er gekozen word voor één van de drie opties word er weer een event getriggerd die weer door gaat naar een nieuwe flow. De opties zijn een willekeurige, snelle of langzame beat. In de derde stap geeft de bot de bijbehorende beat terug in de vorm van een action, API call in dit geval. Voor nu is dat een random woord en random foto. Dit zal later hopelijk nog worden vervangen voor een andere API call. De gebruiker kan dan aangeven of de "beat" goed is of slecht. Als er word gekozen word voor slecht gaat de bot terug naar de vorige stap. Als voor goed gekozen word gaat de bot verder naar de melodie. Voor elk van de drie de opties is de flow hetzelfde alleen is de API call verschillend.
 
 # API calls
 
@@ -57,3 +73,5 @@ async payload => {
   }
 }
 ```
+
+De code zit in een async function die weer in een try-catch constructie zit. Fetch zit helaas niet geïntegreerd in Flow.ai. Eerst word de data opgehaald van de eindpoints natuurlijk. Vervolgens is er een object _Card_ nodig om het plaatje in weer te geven. Daarvoor in zit een _Media_ object nodig zodat het plaatje ook echt te zien is in de chat en niet een URL blijft. Die card voeg je dan toe aan een _Message_ die in de reply word gezet. Dit is uiteindelijk wat er in de chat komt te staan.
