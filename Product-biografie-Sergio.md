@@ -194,3 +194,4 @@ De animatie wordt door middel van JavaScript toegevoegd, omdat het pas moet gebe
 ![Rainbow](https://media2.giphy.com/media/Wl8LlfSVch8YPVHxIj/giphy.gif?cid=790b7611b1b928ff5ae5b558d46bfa8c0b8b06eb232ea222&rid=giphy.gif&ct=g)
 
 # Inspiratie
+We hebben natuurlijk als eerst de website van Thunderboom Records als inspiratie gebruikt.
