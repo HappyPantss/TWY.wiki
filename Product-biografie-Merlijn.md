@@ -44,21 +44,25 @@ Deze code leest de stem van de  gebruiker uit en injecteert die tekst in een inp
 Ook [hier](https://github.com/HappyPantss/TWY/tree/desktop-concept) de branch link van het desktop prototype.
 
 Dit is hoe het kleine prototype uiteindelijk geworden is. Dit heb ik die vrijdag aan Joost laten zien en hij was er toen al erg blij mee. In dat gesprek kwam naar voren dat we de styling meer zelf mochten in vullen. Joost zei "Het mag een Cyberpunk style zijn, meer punky en over de top". 
-". Hij vond het ook prima als de antwoorden e
+". Hij vond het ook prima als de antwoorden hard coded bleven. Inju had wat onderzoek gedaan naar python en dat gebruiken om een chatbot te maken waar dat ging ook niet lukken
 
 ## Week 2
 
-Het leek er meer op alsof we misschien met python moesten gaan werken en meer met artificial intellegence om echt een gesprek te kunnen voeren.
+We wilden zelf later ook meer doen het echt maken van de chatbot want wat is een chatbot nou zonder een echt gesprek 
 
-Op die donderdag hadden we de Workshop met Youri. Die kwam daar met het geniale idee om de chatbot in te zetten om een liedje te maken voor je moeder. Of voor ieder dan die me waar wilden. Hij legde ons uit hoe Flow AI werkt. Een service die artificial intellegende gebruikt om context en tekst te kunnen begrijpen. [Hier](https://github.com/HappyPantss/TWY/wiki/Flow.ai) een link naar de wiki pagina waar ik nader in ga op Flow AI en hoe ons prototype toen werkte. Ik heb daar die donderdag en de vrijdag voor het gesprek met Joost & Max vooral aan gewerkt.
+Op die donderdag hadden we de Workshop met Youri Westplat. Die kwam daar met het geniale idee om de chatbot in te zetten om een liedje te maken voor je moeder. Of voor ieder dan die me waar wilden. Hij legde ons uit hoe Flow AI werkt. Een service die artificial intellegende gebruikt om context en tekst te kunnen begrijpen. [Hier](https://github.com/HappyPantss/TWY/wiki/Flow.ai) een link naar de wiki pagina waar ik nader in ga op Flow AI en hoe ons prototype toen werkte. We wilden om muziek te laten afspelen een API gebruiken om samples uit op te halen. In ons Flow AI prototype deden we dat met zelf gemaakte beats in een app genaamd [Beadz](https://heydon.github.io/beadz-drum-machine/), dat had Youri ons ook laten zien. 
+
+Ik heb daar die donderdag en de vrijdag voor het gesprek met Joost & Max vooral aan gewerkt. Dat was onze tweede iteratie
 
 Joos 7 Max
 
 ## Week 3
 
-Op de maandag van de derde week gingen we nog verder met de uitwerking van het Flow AI prototype. Waar ook hier liepen weer tegen een muur aan. We konden Flow AI niet integreren met een omgeving die we zelf konden maken. Het was ook bijna niet mogelijk om de styling zelf te doen met CSS. Alles moest via de tool van Flow AI. 
+Op de maandag van de derde week gingen we nog verder met de uitwerking van het Flow AI prototype. Waar ook hier liepen weer tegen een muur aan. We konden Flow AI niet integreren met een omgeving die we zelf konden maken. Het was ook bijna niet mogelijk om de styling zelf te doen met CSS. Alles moest via de tool van Flow AI. Ook was het probleem dat ik en de anderen ook maar geen grip kregen op een API waaruit je samples kon halen
 
-We legden onze bevindingen voor aan Vasilis 
+We legden onze bevindingen voor aan Vasilis voor en we hakten toen maar de knoop door om zelf met HTML, CSS en Javascript de muziek bot moesten gaan bouwen. 
+
+Die week heb ik verder besteed aan onderzoek naar libraries die ons konden helpen met muziek maken. Eerst was dat [Bap](https://github.com/adamrenklint/bap). Een kleine library waar je samples mee kon inladen en loops en melodies mee maken. Door iets wat onduidelijke docuementatie en het feit dat er niet veel te voorschijn kwam in google als je een error had zorgde er voor dat ik niet echt verder kwam. Eerst lukte het niet om de npm package of de script link aan de praat te krijgen. En daarna lukte het ook niet om het werkend te krijgen met de uitleg uit de documentatie. Het kwam er ook min of meer op neer dat de code verouderd was en niet meer lekker werkte. De library is tenslotte ook zes jaar oud. Ik kwam ook nog een [presentatie](https://youtu.be/_irRu7FA7Zs) op Youtube tegen van de maker van de library waarin hij uitlegd hoe het werkt. Maar ook dat lukte me niet. 
 
 ## Week 4
 
