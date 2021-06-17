@@ -76,9 +76,11 @@ Die vrijdag had ik blip dus aan de praat maar het was nog niet mogelijk om de me
 
 De losse prototypes hebben we toen samengevoegd aan het begint van de week. De interface en het ontwerp voornamelijk van Sergio en de speech recognition van Inju en dan nog de beat en de melodie van mij in Blip en Tone.js. Daarvoor gebruikten we de Live Share optie van Visual Studio code. Meestal hosten ik die en dat ging allemaal vrij voorspoedig. 
 
-Toen alles samen was ging ik me ook meer focussen op Tone.js om te zorgen dat we ook melodieën konden afspelen.
+Toen alles samen was ging ik me ook meer focussen op Tone.js om te zorgen dat we ook melodieën konden afspelen. De code daarvan staat ook uitgelegd in de [design rationale](https://github.com/HappyPantss/TWY/wiki/Design-Rationale). Er ging veel tijd zitten in het uitzoeken van het dat allemaal werkt en ook deze documentatie was niet de meest duidelijke ooit. Er waren steeds code snippets van hoe je iets moest gebruiken maar nooit een globale uitleg van hoe  je dingen nou echt met elkaar moest verbinden. Ik moest daarom veel zelf uit proberen om het werkend te krijgen. Ik vond uiteindelijk wel een heel vet artikel met code er in die me erg heeft geholpen om Tone.js te snappen. 
 
 ## Week 5
+
+![voor de gekke styling](https://i.imgur.com/Et2xf8P.png)
 
 In de laatste week kwam het vooral aan op wat er stond polijsten. De interface was al aardig op weg met het ontwerp van Sergio maar omdat het nog meer over de top kon en de deadline al gauw inzicht was besloten we om nog wat vetter styling toe te voegen. Ik kwam met het idee om een 80's grid als achtergrond te gebruiken. 
 
@@ -88,5 +90,8 @@ Na wat zoeken vonden we een bewegende achtergrond van een 80's grid die volledig
 
 Op de website van [augemented-ui](https://augmented-ui.com/) zagen we ook nog een cool effect. Dat waren een soort scan lines zoals je wel eens zag op oude CRT tv's. Lijntjes die van beneden naar boven horizontaal over het scherm gewegen. Dit gaf echt een cyberpunk feel aan de hele UI van de chat. 
 
-De logica van het aanpassen van de speech recognition moest ook nog worden aangepast. 
+![desktop](https://i.imgur.com/dWOqeT3.png)
+<img src="https://i.imgur.com/hmCGryQ.png" width="300">
+
+De logica van het aanpassen van de speech recognition moest ook nog worden aangepast. We wilden het namelijk zo makkelijk mogelijk maken voor Joost & Max om de termen waarop TWY reageerd zelf aan te kunnen passen. Daarvoor hadden we een slimme contructie bedacht met array's waar we over heen konden loopen om te kijken of wat jij zegt overeen komt met wat er in die array's staat. Daarvoor verwijs ik ook graag door naar de [design rationale](https://github.com/HappyPantss/TWY/wiki/Design-Rationale) omdat het daar in mee detail staat uitgelegd.
 
