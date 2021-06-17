@@ -1,4 +1,4 @@
-# 🎁 Inhoudsopgave
+# Inhoudsopgave
 * [Logboek / Proces](https://github.com/HappyPantss/TWY/wiki/Product-biografie-Sergio#logboek--proces)
   * [Week 1](https://github.com/HappyPantss/TWY/wiki/Product-biografie-Sergio#week-1)
   * [Week 2](https://github.com/HappyPantss/TWY/wiki/Product-biografie-Sergio#week-2)
