@@ -24,7 +24,7 @@
 
 :unicorn: [Product Biografie Sergio](https://github.com/HappyPantss/TWY/wiki/Product-biografie-Sergio)
 
-# Zelfreflectie
+# Zelf reflectie
 🤯 [Reflectie Inju](https://github.com/HappyPantss/TWY/wiki/Reflectie-Inju)
 
 🤯 [Reflectie Merlijn](https://github.com/HappyPantss/TWY/wiki/Reflectie-Merlijn)
