@@ -201,3 +201,72 @@ Om de melodie daadwerkelijk te horen in de browser moeten we hem starten. Dat ge
 
 ## Complexe stylings onderdelen
 
+### Augmented UI
+
+Joost dacht dat de style van Cyberpunk wel bij TWY zou passen. Hierop hebben wij schetsen voor gemaakt, en bedacht hoe we dit zouden implementeren. Met wat zoeken, zijn we de npm package augmented-ui tegen gekomen. Dit zorgt ervoor dat we makkelijker cyberpunk en sci-fi achtige ui elementen kunnen toevoegen.
+
+In de HTML voeg je aan het element waar je de styling op wilt, een nieuwe attribute toe. Hierin zet je je variables, die kan samen stellen op [augmented-ui](http://augmented-ui.com/mixinmixer/). Je kan er zelf voor kiezen of je een border, inlay of niks wilt. Deze code ziet er bijvoorbeeld als volgt uit:
+
+```hmtl
+<div data-augmented-ui="tl-clip-y t-clip-x tr-2-clip-x border"></div>
+```
+
+Hier heeft het element dus een border en komt het element er als volgt uit te zien:
+
+![buttons](https://i.imgur.com/dJtkIiX.png)
+
+Om dit te customizen, kan je een aantal CSS properties toevoegen. Dit element maakt gebruik van:
+
+```css
+--aug-border-bg: white;
+```
+
+Dit maakt de border wit.
+
+### Animaties
+
+Zodra er muziek wordt afgespeeld, worden er lichtjes geanimeerd. Dit gebeurd door een simpele CSS animatie, die wordt toegevoegd wanneer er muziek wordt afgespeeld. 
+
+```css
+
+@keyframes rainbow {
+    0% {
+        box-shadow: inset 0 -60px 60px -30px red;
+    }
+    12.5% {
+        box-shadow: inset 0 -80px 60px -30px violet;
+    }
+    25% {
+        box-shadow: inset 0 -40px 60px -30px indigo;
+    }
+    37.5% {
+        box-shadow: inset 0 -80px 60px -30px blue;
+    }
+    50% {
+        box-shadow: inset 0 -60px 60px -30px green;
+    }
+    62.5% {
+        box-shadow: inset 0 -80px 60px -30px lightgreen;
+    }
+    75% {
+        box-shadow: inset 0 -40px 60px -30px yellow;
+    }
+    87.5% {
+        box-shadow: inset 0 -80px 60px -30px orange;
+    }
+    100% {
+        box-shadow: inset 0 -60px 60px -30px red;
+    }
+```
+
+De animatie wordt door middel van JavaScript toegevoegd, omdat het pas moet gebeuren als er muziek wordt afgespeeld. De animatie veranderd de inset box-shadow van kleur en de positie, zodat het als disco ligt er uit komt te zien.
+
+```css
+.default {
+    animation-iteration-count: infinite;
+    animation-name: rainbow;
+    animation-duration: 3s;
+}
+
+```
+
