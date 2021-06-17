@@ -16,7 +16,7 @@
 
 :abacus: [Figma Schermen](https://github.com/HappyPantss/TWY/wiki/Figma-Schermen) 
 
-# Individuele Product Biografie
+# Individuele PB
 
 :rainbow: [Product Biografie Inju](https://github.com/HappyPantss/TWY/wiki/Product-biografie-Inju) 
 
