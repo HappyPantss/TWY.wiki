@@ -191,6 +191,6 @@ De animatie wordt door middel van JavaScript toegevoegd, omdat het pas moet gebe
 }
 ```
 
-![Rainbow](https://i.imgur.com/IgZeXNn.mp4)
+![Rainbow](https://i.imgur.com/IgZeXNn.gif)
 
 # Inspiratie
