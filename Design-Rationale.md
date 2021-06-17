@@ -30,7 +30,35 @@ recognition.interimResults = true
 
 ## Blip.
 
+```js
+blip.sampleLoader()
+        .samples({
+            'kick': `./sounds/kick.wav`,
+        })
+        .done(loaded)
+        .load();
+```
+
+```
+var kick = blip.clip().sample('kick')
+
+kickBeat = blip.loop()
+            .tempo(beatsPerMinute)
+            .data(randomKickPattern)
+            .tick(function (t, d) {
+                if (d) {
+                    kick.play(t)
+                }
+            });
+
+kickBeat.start()
+
+kickBeat.stop()
+```
+
 ## Tone.js
+
+
 
 ## Complexe stylings onderdelen
 
