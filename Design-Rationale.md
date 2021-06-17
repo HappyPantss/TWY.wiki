@@ -22,11 +22,28 @@ De applicatie werkt volledig op desktop, mobiel en alles daar tussen in.
 
 ## Speech recognition
 
+Sergio heeft al eens eerder gewerkt met speech recognition gewerkt voor het vak human centered design. Merlijn en Inju hebben daar nog kleine testjes op gedaan. De code er voor is heel erg simpel naar onze verbazing. Speech recognition is een deel van de Web Speech API, dit zit dus gewoon al standaard in JavaScript, wat het makkelijker maakt om het te implementeren.
+
+Er zijn functies die kijken wanneer je wat inspreekt, wanneer je klaar bent met inspreken, wanneer de recognition een result heeft gevonden en wanneer er geen match is. Ook kan je spelen met andere talen, en dat scheelt, want wij hebben dit project nu in het Nederlands gemaakt, maar dat kan ook makkelijk naar het Engels veranderd worden.
+
+De basis code om Speech Recognition te laten werken, is eigenlijk heel makkelijk, omdat het dus al een JavaScript API is
+
 ```js
 var SpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition
 var recognition = new SpeechRecognition()
 recognition.interimResults = true
 ```
+
+Je kan de functies op bepaalde manieren schrijven, en om als voorbeeld te nemen om te zien of er een resultaat is, kun je in ieder geval deze 2 opties gebruiken:
+
+**Optie 1**
+
+`recognition.onresult = function(event) { ... }`
+
+**Optie 2**`
+
+`recognition.addEventListener('result', (e) => { ... }`
+
 
 ## Blip.
 
@@ -85,6 +102,8 @@ let synth = new Tone.Synth({
         }
     }).toDestination();
 ```
+Alle logica van het maken van de melodie staat ook in een aparte functie en module. Om te beginnen maken we een instrument aan of te wel een synth. Die geven we bepaalde properties mee. Welke vorm het geluid moet hebben `fatsawtooth` in dit geval. Dat kan ook zijn sine, cubic of sawtooth. Dan geven we het volume mee. Nu staat die op -10 omdat het anders veel te hard staat. Daar weer onder defineren we wat properties over de tonen. Eigenlijk staat daar hoe lang een toon te horen is. Attack betekend de fade in en release betekend de fade out. En als dat allemaal gedefinieerd is word de synth naar de `destination` gestuurd, de destination is eigenlijk het output device. 
+
 
 ```js
 sequenceOne = new Tone.Sequence(function (time, note) {
@@ -93,11 +112,15 @@ sequenceOne = new Tone.Sequence(function (time, note) {
     }, melody, '4n')
 ```
 
+Dan maken we een `sequence` aan die er voor zorgt dat we een melodie kunnen afspelen met de synth die we al eerder hebben aangemaakt. Eerst zetten we de synth in de secquence. Dan geven we de melodie mee die uit de globalscope komt en zeggen we dat de maat 4n is. Dit betekend een vierkwarts maat. 
+
 ```js
 Tone.Transport.bpm.value = beatsPerMinute
     Tone.Transport.start()
     sequenceOne.start()
 ```
+
+Om de melodie daadwerkelijk te horen in de browser moeten we hem starten. Dat gebeurt door de Tone te starten samen met de sequence. Boven aan heven we ook nog de bpm mee die het zelfde is als de beat van Blip. zodat ze samen lopen.
 
 ## Complexe stylings onderdelen
 
