@@ -1,4 +1,4 @@
-# Vooronderzoek
+# Onderzoek
 
 [Debrief](https://github.com/HappyPantss/TWY/wiki/Debrief) 📝
 
