@@ -1,8 +1,8 @@
 # Onderzoek
 
-[Debrief](https://github.com/HappyPantss/TWY/wiki/Debrief) :memo:
+:memo: [Debrief](https://github.com/HappyPantss/TWY/wiki/Debrief)
 
-[Design Rationale](https://github.com/HappyPantss/TWY/wiki/Design-Rationale) :rocket:
+:rocket: [Design Rationale](https://github.com/HappyPantss/TWY/wiki/Design-Rationale) 
 
 # Research
 
