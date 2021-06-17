@@ -30,7 +30,7 @@ recognition.interimResults = true
 
 ## Blip.
 
-Blip is een kleine library die we gebruiken om audio samples in te laden en om de drum loops mee te maken. Blip gebruiken we binnen een functie die wordt aangeroepen zodra een keyword wordt herkent in de speech recognition en de muziek dus begint met spelen. 
+Blip is een simpele library die we gebruiken om audio samples in te laden en om de drum loops mee te maken. Blip gebruiken we binnen een functie die wordt aangeroepen zodra een keyword wordt herkent in de speech recognition en de muziek dus begint met spelen. 
 
 ```js
 blip.sampleLoader()
@@ -63,6 +63,8 @@ kickBeat.start()
 kickBeat.stop()
 }
 ```
+
+Zoals gezegd worden de drumpatterns en de bpm uit de globalscope meegegeven aan deze functie meegegeven om de logica op te splitsen maar ook om te zorgen dat de code die de patterns ranomized maar één keer word uitgevoerd. Ook word de bpm aangepast in de globalscope omdat je die moet kunnen veranderen met een stem commando.
 
 ## Tone.js
 
