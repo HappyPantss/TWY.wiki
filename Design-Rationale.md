@@ -44,6 +44,83 @@ Je kan de functies op bepaalde manieren schrijven, en om als voorbeeld te nemen 
 
 `recognition.addEventListener('result', (e) => { ... }`
 
+Speech recognition zou niks zijn als we niet de woorden konden uitlezen. Daarom komt er nog flink wat logica aan te pas om de verschillende stem commando's te kunnen herkennen.
+
+Zodra je op de speech knop klikt worden er verschillende events afgevuurd. 
+
+```js
+let userMeta = document.createElement('p')
+    userMeta.classList.add('text_meta')
+    userMeta.innerText = 'You'
+```
+
+Eerst word er een element in de chat toegevoegd die laat zien wat je aan het zeggen bent. 
+
+```js
+recognition.addEventListener('result', (e) => {
+    text = Array.from(e.results)
+        .map(result => result[0])
+        .map(result => result.transcript)
+        .join('')
+
+    userResponse.innerText = text
+    newMessage.appendChild(userResponse)
+
+    if (e.results[0].isFinal) {
+        userResponse = document.createElement('p')
+    }
+
+    chatBox.scrollTop = chatBox.scrollHeight
+})
+```
+
+Recognition krijgt een eventlistener die wat je zegt omzet in tekst en het plaatst in het berichtje was zojuist aan de chat is toegevoegd. Wanneer de gebruiker is gestopt met praten word een functie uitgevoerd die herkent wat er gezegd wordt. De tekst wordt dan eerst omzet naar lowercase letters.
+We hebben verschillende array's met termen waar de code op reageert. Die hebben we opgedeeld in vijf categorieën. Termen voor de beat, melodie, sneller, langzamer en effect. Dit hebben we gedaan omdat het zo makkelijker is om meer termen toe toevoegen als Joost en Max dat zouden willen.
+
+```js
+const beat = ["beat", "doe maar wat", "random", "ritme", "slagwerk", "trommel", "kick", "kik", "snare", "hihat", "basedrum", "tom", "crash", "ride"]
+const melody = ["melodie", "melody", "lied", "deun", "loop", "tune", "wijs", "muziekstuk", "riedel", "klank", "compositie"]
+const slower = ["langzaam", "sloom", "slomer", "slow", "traag", "trager", "treuzelend", "zacht", "kalm", "rustig", "lui", "geleidelijk", "saai"]
+const faster = ["fast", "speed", "snel", "hard", "rap", "vlug", "vlot", "gauw", "subiet"]
+const effect = ["effect", "effekt", "transitie", "trans", "gevolg", "lijp"]
+
+const checkIfExists = beat.concat(melody, slower, faster, effect)
+```
+
+Van de vijf arrays maken we er eerst één. Dat is om te checken of wat je zegt überhaupt voorkomt in één van de array's. 
+
+```js
+const existsToString = checkIfExists.toString()
+
+if (speechToText.search(existsToString)) { ... }
+```
+
+De `speechToText` is in dit geval de lowercase tekst. `existsToString` is alle vijf de array's maar dan omgezet in string. Dit is nodig omdat de functie `search()` alleen string accepteerd. `search()` kijkt in de string of er iets in zit dat gelijk is aan de `speechToText`. Als dat zo is zijn er vijf filter functions die weer gaan kijken met welke term het ingesproken bericht overeenkomt binnen de welke van de vijf array's/ categorieën. 
+
+```js
+beat.filter((item) => {
+            if (speechToText.includes(item)) {
+                const reply = 'Wat vind je van deze sicke beat? Moet het tempo aangepast nog aangepast denk je? Anders gaan we verder met een melodie'
+                twyResponseMessage(reply)
+
+                setTimeout(() => {
+                    setupBeat(underEight, underThirteen, underFive, randomKick, randomSnare, bpm)
+                }, 1500)
+            }
+        })
+```
+
+Hier boven is de eerste filter functie te zien. Dus als er bijvoorbeeld beat word gezegd word er een berichtje terug gestuurd door TWY. `twyResponseMessage()` is een functie die we bij elke reactie gebruiken, hier in gebeurd het aanmaken van HTML elementen in het appenden er van de chat.
+Eerst verschijnt dat berichtje en na  1,5 seconden begint dan de beat te spelen. 
+Dit proces is bij elk array bijna het zelfde alleen word er dus een ander berichtje terug gestuurd en de muziek past zich aan. 
+
+Om te voorkomen dat je gelijk ook de melodie krijgt als je de muziek sneller wilt laten spelen hebben we een boolean toegevoed die kijkt of de melodie al eens een keer is afgespeeld en als dat zo is word ook pas de melodie afgespeelt.
+
+```js
+if (melodyPlayed == true) {
+  setupMelody(randomMelody, bpm)
+}
+```
 
 ## Blip.
 
