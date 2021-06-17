@@ -48,7 +48,9 @@ Dit is hoe het kleine prototype uiteindelijk geworden is. Dit heb ik die vrijdag
 
 ## Week 2
 
-We wilden zelf later ook meer doen het echt maken van de chatbot want wat is een chatbot nou zonder een echt gesprek. Toen hadden we namelijk nog in ons hoofd dat dat wel echt belangrijk was Ookal vond Joost het niet erg. 
+We wilden zelf later ook meer doen het echt maken van de chatbot want wat is een chatbot nou zonder een echt gesprek. Toen hadden we namelijk nog in ons hoofd dat dat wel echt belangrijk was kokal vond Joost het niet erg. 
+
+Ik heb nog wat verder getweekt aan mijn prototype die ik de week er voor had gemaakt en ik deed nog wat onderzoek naar andere opties voor chatbots.
 
 Op die donderdag hadden we de Workshop met Youri Westplat. Die kwam daar met het geniale idee om de chatbot in te zetten om een liedje te maken voor je moeder. Of voor ieder dan die me waar wilden. Hij legde ons uit hoe Flow AI werkt. Een service die artificial intellegende gebruikt om context en tekst te kunnen begrijpen. [Hier](https://github.com/HappyPantss/TWY/wiki/Flow.ai) een link naar de wiki pagina waar ik nader in ga op Flow AI en hoe ons prototype toen werkte. We wilden om muziek te laten afspelen een API gebruiken om samples uit op te halen. 
 
