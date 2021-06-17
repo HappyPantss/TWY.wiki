@@ -1,3 +1,21 @@
+# 🎁 Inhoudsopgave
+* [Logboek / Proces](https://github.com/HappyPantss/browser-technologies-2021#-live-versie)
+  * [Week 1](https://github.com/HappyPantss/browser-technologies-2021#-concept)
+  * [Week 2](https://github.com/HappyPantss/browser-technologies-2021#-concept)
+  * [Week 3](https://github.com/HappyPantss/browser-technologies-2021#-concept)
+  * [Week 4](https://github.com/HappyPantss/browser-technologies-2021#-concept)
+  * [Week 5](https://github.com/HappyPantss/browser-technologies-2021#-concept)
+  * [Uitleg](https://github.com/HappyPantss/browser-technologies-2021#uitleg)
+  * [Use case](https://github.com/HappyPantss/browser-technologies-2021#use-case)
+* [Iteraties](https://github.com/HappyPantss/browser-technologies-2021#%EF%B8%8F-schets)
+  * [Schetsen](https://github.com/HappyPantss/browser-technologies-2021#%EF%B8%8F-schets)
+  * [Prototypen](https://github.com/HappyPantss/browser-technologies-2021#%EF%B8%8F-schets)
+* [Concept](https://github.com/HappyPantss/browser-technologies-2021#%EF%B8%8F-schets)
+* [Werkwijze en planning](https://github.com/HappyPantss/browser-technologies-2021#%EF%B8%8F-schets)
+* [Testen](https://github.com/HappyPantss/browser-technologies-2021#%EF%B8%8F-schets)
+* [Voorbeeld code](https://github.com/HappyPantss/browser-technologies-2021#%EF%B8%8F-schets)
+* [Inspiratie](https://github.com/HappyPantss/browser-technologies-2021#%EF%B8%8F-schets)
+
 # Logboek / Proces
 ## Week 1
 ### Eerste stapjes
