@@ -60,13 +60,33 @@ Joos 7 Max
 
 Op de maandag van de derde week gingen we nog verder met de uitwerking van het Flow AI prototype. Waar ook hier liepen weer tegen een muur aan. We konden Flow AI niet integreren met een omgeving die we zelf konden maken. Het was ook bijna niet mogelijk om de styling zelf te doen met CSS. Alles moest via de tool van Flow AI. Ook was het probleem dat ik en de anderen ook maar geen grip kregen op een API waaruit je samples kon halen
 
-We legden onze bevindingen voor aan Vasilis voor en we hakten toen maar de knoop door om zelf met HTML, CSS en Javascript de muziek bot moesten gaan bouwen. 
+We legden onze bevindingen voor aan Vasilis voor en we hakten toen maar de knoop door om zelf met HTML, CSS en Javascript de muziek bot moesten gaan bouwen. We besloten om zelf maar muziek API's te onderzoeken en toen heb ik d
 
 Die week heb ik verder besteed aan onderzoek naar libraries die ons konden helpen met muziek maken. Eerst was dat [Bap](https://github.com/adamrenklint/bap). Een kleine library waar je samples mee kon inladen en loops en melodies mee maken. Door iets wat onduidelijke docuementatie en het feit dat er niet veel te voorschijn kwam in google als je een error had zorgde er voor dat ik niet echt verder kwam. Eerst lukte het niet om de npm package of de script link aan de praat te krijgen. En daarna lukte het ook niet om het werkend te krijgen met de uitleg uit de documentatie. Het kwam er ook min of meer op neer dat de code verouderd was en niet meer lekker werkte. De library is tenslotte ook zes jaar oud. Ik kwam ook nog een [presentatie](https://youtu.be/_irRu7FA7Zs) op Youtube tegen van de maker van de library waarin hij uitlegd hoe het werkt. Maar ook dat lukte me niet. 
 
+Toen kwam ik terecht top de library [Blip](https://jshanley.github.io/blip/). Deze deed eigenlijk bijna het zelfde als Bap alleen werkte het dit keer wel. Je kunt samples inladen en loops maken die je weer kunt combineren om een beat met meerdere instrumenten te maken.
+
+En om de melodieën te maken wild ik [Tone.js](https://tonejs.github.io/). Daar had ik in de derde week nog niet genoeg tijd voor maar de beat was dus al mogelijk. 
+
+Over de werking van Blip. en Tone.js heb ik een [artiekel](https://github.com/mbergevoet/weekly-nerd-2021/wiki/Web-Audio-API) geschreven voor de Weekly Nerd. De uitleg van hoe ik het gebruik in ons prototype is ook terug te lezen in de [design rationale](https://github.com/HappyPantss/TWY/wiki/Design-Rationale).
+
+Die vrijdag had ik blip dus aan de praat maar het was nog niet mogelijk om de melodie er over heen te spelen. Dat lieten we aan Joost en Max zien die al erg einthausiast waren dat het me was gelukt om muziek uit de browser te krijgen. Het was het plan voor de volgende week om alle losse dingen die Sergio, Inju en ik hadden gemaakt samen te voegen.
+
 ## Week 4
+
+De losse prototypes hebben we toen samengevoegd aan het begint van de week. De interface en het ontwerp voornamelijk van Sergio en de speech recognition van Inju en dan nog de beat en de melodie van mij in Blip en Tone.js. Daarvoor gebruikten we de Live Share optie van Visual Studio code. Meestal hosten ik die en dat ging allemaal vrij voorspoedig. 
+
+Toen alles samen was ging ik me ook meer focussen op Tone.js om te zorgen dat we ook melodieën konden afspelen.
 
 ## Week 5
 
-In de laatste week kwam het vooral aan op wat er stond polijsten
+In de laatste week kwam het vooral aan op wat er stond polijsten. De interface was al aardig op weg met het ontwerp van Sergio maar omdat het nog meer over de top kon en de deadline al gauw inzicht was besloten we om nog wat vetter styling toe te voegen. Ik kwam met het idee om een 80's grid als achtergrond te gebruiken. 
+
+![grid](https://i.imgur.com/8j49JRr.jpg)
+
+Na wat zoeken vonden we een bewegende achtergrond van een 80's grid die volledig met CSS gemaakt was. Er werd gebruik gemaakt van een linear gradient als achtergrond die het grid vormde samen met perspective die zorgt voor de diepte. Daar was een animatie aan toegevoegd die het lied bewegen. Na wat geklooi hadden we die werkend.
+
+Op de website van [augemented-ui](https://augmented-ui.com/) zagen we ook nog een cool effect. Dat waren een soort scan lines zoals je wel eens zag op oude CRT tv's. Lijntjes die van beneden naar boven horizontaal over het scherm gewegen. Dit gaf echt een cyberpunk feel aan de hele UI van de chat. 
+
+De logica van het aanpassen van de speech recognition moest ook nog worden aangepast. 
 
