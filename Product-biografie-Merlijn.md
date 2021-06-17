@@ -76,7 +76,13 @@ Die vrijdag had ik blip dus aan de praat maar het was nog niet mogelijk om de me
 
 De losse prototypes hebben we toen samengevoegd aan het begint van de week. De interface en het ontwerp voornamelijk van Sergio en de speech recognition van Inju en dan nog de beat en de melodie van mij in Blip en Tone.js. Daarvoor gebruikten we de Live Share optie van Visual Studio code. Meestal hosten ik die en dat ging allemaal vrij voorspoedig. 
 
-Toen alles samen was ging ik me ook meer focussen op Tone.js om te zorgen dat we ook melodieën konden afspelen. De code daarvan staat ook uitgelegd in de [design rationale](https://github.com/HappyPantss/TWY/wiki/Design-Rationale). Er ging veel tijd zitten in het uitzoeken van het dat allemaal werkt en ook deze documentatie was niet de meest duidelijke ooit. Er waren steeds code snippets van hoe je iets moest gebruiken maar nooit een globale uitleg van hoe  je dingen nou echt met elkaar moest verbinden. Ik moest daarom veel zelf uit proberen om het werkend te krijgen. Ik vond uiteindelijk wel een heel vet artikel met code er in die me erg heeft geholpen om Tone.js te snappen. 
+Toen alles samen was ging ik me ook meer focussen op Tone.js om te zorgen dat we ook melodieën konden afspelen. De code daarvan staat ook uitgelegd in de [design rationale](https://github.com/HappyPantss/TWY/wiki/Design-Rationale). Er ging veel tijd zitten in het uitzoeken van het dat allemaal werkt en ook deze documentatie was niet de meest duidelijke ooit. Er waren steeds code snippets van hoe je iets moest gebruiken maar nooit een globale uitleg van hoe  je dingen nou echt met elkaar moest verbinden. Ik moest daarom veel zelf uit proberen om het werkend te krijgen. Ik vond uiteindelijk wel een heel vet [artikel](https://www.devbridge.com/articles/tonejs-coding-music-production-guide/) met code er in die me erg heeft geholpen om Tone.js te snappen. 
+
+Inju heeft me later ook nog geholpen om verschillend melodiën te maken die ik kon gebruiken voor Tone.js. Je kunt in Tone.js namelijk arrays met noten invoeren in een sequence die het afspeelt met een door jou ingesteld insturment. Hier onder zie je een voorbeeld van hoe zo'n noten array er dan uit ziet. Op basis van de beats per minute die je mee heeft aan de sequence word de snelheid van de melodie bepaald. Eena ndere vette feature is dat je door weer een array binnen dit array aan te maken zoals je hier onder dus kunt zien. Je kunt meerdere noten sneller laten af spelen wat voor een iets minder houterig effect zorgt als de melodie wordt af gespeeld.
+
+```js
+const melody = ["E3", ["D3", "E3", "F3", "E3"], "B4", ["B2", "A2"], "A3", "B3", "C3", "B2"]
+```
 
 ## Week 5
 
