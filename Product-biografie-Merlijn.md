@@ -50,7 +50,13 @@ Dit is hoe het kleine prototype uiteindelijk geworden is. Dit heb ik die vrijdag
 
 We wilden zelf later ook meer doen het echt maken van de chatbot want wat is een chatbot nou zonder een echt gesprek. Toen hadden we namelijk nog in ons hoofd dat dat wel echt belangrijk was kokal vond Joost het niet erg. 
 
-Ik heb nog wat verder getweekt aan mijn prototype die ik de week er voor had gemaakt en ik deed nog wat onderzoek naar andere opties voor chatbots.
+Ik heb nog wat verder getweekt aan mijn prototype die ik de week er voor had gemaakt en ik deed nog wat onderzoek naar andere opties voor chatbots. Ook probeerde ik nog wat dingen uit met de cyberpunk aesthetic, alleen maar ook met Sergio. Ook besloten we een kleuren pallet te maken. Hieronder wat schetsen.
+
+![cyberpunk test](https://i.imgur.com/x9JDaio.png)
+![palette](https://i.imgur.com/UgImADW.png)
+
+<img src="https://i.imgur.com/HHLbLqn.png" width="400"> 
+<img src="https://i.imgur.com/jM52Upf.png" width="400"> 
 
 Op die donderdag hadden we de Workshop met Youri Westplat. Die kwam daar met het geniale idee om de chatbot in te zetten om een liedje te maken voor je moeder. Of voor ieder dan die me waar wilden. Hij legde ons uit hoe Flow AI werkt. Een service die artificial intellegende gebruikt om context en tekst te kunnen begrijpen. [Hier](https://github.com/HappyPantss/TWY/wiki/Flow.ai) een link naar de wiki pagina waar ik nader in ga op Flow AI en hoe ons prototype toen werkte. We wilden om muziek te laten afspelen een API gebruiken om samples uit op te halen. 
 
