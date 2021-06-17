@@ -2,62 +2,84 @@
 ## Week 1
 ### Eerste stapjes
 We begonnen het project met het elkaar te bespreken wat precies het concept was. We kregen namelijk een beschrijving van de wat de opdrachtgever graag zou willen als product. Onze opdrachtgever was Joost van Thunderboom Records. Zij zijn een onderzoeksplatform dat zich inzet voor de verantwoorde ontwikkeling en toepassing van kunstmatige intelligentie in de muziekindustrie. Dit doen zij door computer-gegenereerde robot artiesten en robot instrumenten te bouwen met hun partners. In dit project zou dat specifiek voor TWY zijn. Zij wilden graag dat wij een conversational interface voor TWY gingen maken. Hierin zouden haar toekomstige fans met haar kunnen chatten. Maar word dit dan een Instagram chatbot? Of kunnen we iets met spraak? Wat is haar tone of voice? En wat zijn de onderwerpen waar ze over praat? Dat waren een beetje de vragen van de opdrachtgever. De enige data die wij mee kregen was haar muziek en haar uiterlijk.
+
 ### Schetsen
 Na wat onderzoek, zijn we schetsen gaan maken voor het design. Dat deden we individueel in een gezamenlijk Figma project. Ik nam als eerst de style van de Thunderboom Records site als inspiratie en ben gaan bouwen. Zelf vond ik dat wat te saai, dus ben ik zelf een style gaan bedenken, wat ik bij TWY vond passen, en daar zijn deze schermen uitgekomen:
 ![Eerste schetsen]()
 ![Tweede schetsen]()
+
 ### Eerste schetsen programmeren
 Na de schetsen ben ik maar gaan programmeren, want dan heb ik alvast iets voor als we verder gaan aan het eindproduct! En op het Web kan je natuurlijk beter interacteren dan op schets.
 ![Eerste prototype]()
+
 ### Wat moeten we nu?
 Na nader onderzoek, zijn we eruit gekomen dat een instagram chatbot niet mogelijk was, omdat Instagram dit niet toelaat. Het was wel mogelijk om een Facebook (messenger) bot of WhatsApp bot te maken. 
 En daar mee zijn wij naar Vasilis (onze coach voor dit project) gegaan, en hebben we deze ideeën voorgelegd. En daar hebben we gezegd dat dat niks word, omdat het buiten onze expertise ligt, en het sluit ook niet aan op wat we tijdens de minor geleerd hebben. Vasilis kwam met het idee om Yuri (een andere leraar, die verstand heeft van chatbots) een workshop aan ons te laten geven. In deze workshop hebben wij als eerst het concept omgebouwd naar iets duidelijker en leukers. Daarna heeft Yuri ons laten werken met Flow AI. Flow AI is een platform waarop je een visuele chatbot kan creëren voor Facebook, WhatsApp, Web en meer. Dus daar hebben wij die week mee gewerkt.
 ![Flow AI]()
+
 ### Algemeen
 Voor de rest als algemene klusjes, heb ik op mijn account de TWY repository gemaakt op GitHub, om hier onze documentatie op te slaan en de code op te slaan. Hier hebben we wat standaard dingen opgeschreven over de opdracht.
+
 ## Week 2
 ### Verder onderzoek doen
 Omdat we nu weten dat we verder gaan met een platform, zijn we gaan onderzoeken wat voor platforms er allemaal zijn wat betreft chatbots. Wat kan je er mee? Zijn er ook gratis bots naast veel betaalde? We hebben zelf niks geinstalleerd, maar zijn een aantal platforms tegengekomen. Zoals TensorFlow, Watermelon (betaald), Futy. 
+
 ### Nieuw onderzoek doen en nieuwe style schetsen maken
 In het gesprek met Joost, kwam hij met een style idee. Hij vind namelijk de styling van de game Cyberpunk bij TWY passen. Het idee van neon lichten sprak hem erg aan. Dus hier zijn we onderzoek naar gaan doen. We kwamen op wat websites voor inspiratie, en zijn gaan schetsen in Figma. Ik heb hier dus de website van Cyberpunk gebruikt voor de vierkanten met hoekjes.
 ![Cyber style schets]()
+
 ### Workshop van Yuri
 Op donderdag kregen we de workshop van Yuri. Deze workshop kregen we, omdat we heel erg vast zaten in het proces. We wisten niet hoe we verder moesten, want een hele AI bot zelf maken was veelte moeilijk, we wisten niet of we misschien Python mochten gebruiken, Instagram bots mochten niet en we hadden geen idee of we de opdracht mochten veranderen. Met de workshop begonnen we met de opdracht redesignen. De opdrachtgever zelf was heel erg vaag in het beschrijven wat hij nou precies wilde als product. Daarom hadden Yuri en Vasilis besloten om het concept om te gooien. Niet helemaal een nieuw product verzinnen, maar iets waar we een chatbot mee konden combineren. Toen kwamen we op het idee om TWY een nummer te laten maken voor de fans. Je moest dus tegen TWY gaan praten, en hieruit kreeg je een nummer ‘geschreven’ door TWY. Hier hadden we wat onderzoek en brainstorm methodes op los gegooid en wisten we wat we gingen doen. Toen we dat wisten, ging Yuri over Flow AI uitleggen. Dit zou erg simpel zijn, en hiermee konden we iets maken. We konden zelfs API’s gebruiken!
+
 ### Werken met Flow AI
 Na die dag, zijn we eigenlijk alleen maar bezig geweest met Flow AI. Ik heb zelf wat dingen lopen testen, om bijvoorbeeld een API te laten werken. En Merlijn ging het hele product maken.
+
 ### Onderzoek naar audio/ muziek packages en API’s
 Terwijl Merlijn bezig was met Flow AI, ben ik onderzoek gaan doen naar welke audio/ muziek packages en/ of  API’s  we misschien konden gebruiken. We hadden namelijk al wat voorbeelden van Yuri mee gekregen, maar dit waren geen API’s, dus die moesten we zelf zoeken.
+
 ## Week 3
 ### Flow AI is het hem net niet
 Na wat gespeel met Flow AI, kwamen we erachter dat je geen npm packages konden gebruiken, wat wij wel graag wilden, want we hadden wat gevonden om muziek mee te maken. Omdat Flow AI het niet werd, hebben we gezegd dat we iets zelf gingen maken, en dat we het chatbot idee opzij gingen leggen, maar wel het Flow AI gedeelte nog konden laten zien aan Joost (de opdrachtgever).
+
 ### Nieuwe schetsen als prototype maken
 Omdat Joost vorige week had gezegd dat hij Cyberpunk style leuk vond passen bij TWY, ben ik daarna meteen nieuwe schetsen gaan maken. Om dit wat leuker te maken, en interactiever, ben ik dit gaan programmeren. Ook om te spelen met andere cyberpunk aspecten.
 ![Prototype schets Cyberpunk]()
+
 ### Pizzicato proberen
 Na het onderzoeken van muziek/ audio packages en API’s zijn we op een lijst gekomen met wat voorbeelden. Daar hebben we allemaal 1 van uit gepakt, en die zijn we gaan testen, kijken of we er wat leuks mee konden maken. Ik had de package [Pizzicato]( https://alemangui.github.io/pizzicato/) gekozen. Pizzicato.JS is een web audio Javascript Library. Ze kijken specifiek naar het makkelijk maken van het maken en manipuleren van geluid via de Web Audio API. Ik vond het zelf heel tof om mee te werken, want je kon met deze package hele leuke effecten toevoegen.
+
 ### Proberen te samenvoegen
 Na allemaal onze package getest te hebben, zijn we erachter gekomen om Tone.JS en Blip.JS te gebruiken. Deze konden met behulp van noten beats maken! Maar ook melodieën en effecten, en dat wilde we graag. Omdat ik het prototype had gecodeerd, wilde we dit samenvoegen met de packages, om hiermee verder te gaan. Dit was nog best lastig, want iedereen werkt op een andere manier, en de code was bij iedereen anders.
+
 ### GSAP workshop Joost
 Tijdens deze meesterproef konden we ons inschrijven voor een aantal workshops. Deze zouden ons dan verder kunnen helpen met de opdracht, of ze waren algemeen leuk/ interessant. Ik had mezelf bij onder andere de workshop van Joost ingeschreven, hier ging hij GSAP uitleggen, super vet! Maar er was niet iets wat we konden gebruiken bij ons project.
+
 ## Week 4
 ### Verder met mergen van losse projecten
 Vorige week hebben we geprobeerd om alles bij elkaar toe te voegen. Dit was toen niet helemaal gelukt, omdat het kort tijd was, en het allemaal niet op elkaar leek natuurlijk. Daarom zijn we nu stap voor stap begonnen, en was het ons gelukt om alles bij elkaar te doen. Nu konden we met mijn interface de audio features gebruiken.
+
 ### Bugs fixen
 Omdat we alles bij elkaar gingen voegen, hadden we natuurlijk heel veel bugs die gefixed moesten worden. Dit ging vooral van het afspelen van de audio. Dus hier gingen we met zijn 3en aan, om dit zo snel mogelijk goed te krijgen.
+
 ### Verder aan de styling + animaties
 Het gebruik het geluid, was redelijk goed gelukt. Daarom ging ik verder aan de styling, want ik had hier nog wat puntjes die ik wilde verbeteren. We wilden bijvoorbeeld geen tekst vakken meer gebruiken, en alleen onze stem. Daarom heb ik er maar 2 (3) knopjes ingelaten. De pauze en play knop moesten natuurlijk blijven, maar om dit mooi te laten worden, word er als eerste de pauze knop laten zien, en zodra je hierop drukt, gaat die weg en krijg je de play button, en andersom. Ook wilde ik heel graag iets met animaties doen, al was het niet al te moeilijk. Omdat we iets met muziek doen, wilde ik graag iets met licht. Dus daarom heb ik er voor gezorgd dat er licht word geanimeerd, zodra er muziek word afgespeeld.
+
 ### Geen meeting
 Deze week zouden we zoals elke vrijdag of donderdag een afspraak hebben met Joost en Max. Maar helaas kregen we een paar minuten over tijd het bericht dat ze het niet meer konden redden. Dit was jammer, want we hadden heel veel nieuwe dingen om te laten zien! En we vragen tijdens de meetings altijd om feedback natuurlijk! Dit was er dus helaas niet, en nu moesten we maar hopen dat alles goed was, want volgende week moest het eindproduct al gepresenteerd worden!
-We hadden 
+
 ## Week 5
 ### Eerste fysieke meeting Vasilis
 Op dinsdag hadden we onze eerste fysieke meeting met Vasilis op school. Dit was natuurlijk heel fijn, want zo konden wij ons product laten zien, en kon hij het zelf proberen.
+
 ### Feedback Vasilis
 Tijdens het gesprek gaf Vasilis ook wat feedback om misschien nog toe te voegen. We waren al heel veel, dus dat was heel fijn om te krijgen. Hier zijn we natuurlijk aan gaan werken. Een feedback puntje was namelijk dat Joost en Max misschien wel zelf commando’s wilde toevoegen, dus zijn we een makkelijke manier gaan maken, waarbij de bot op meerdere antwoorden kan reageren. Joost en Max zouden dan ook zelf commando’s kunnen toevoegen.
+
 ### Laatste puntjes op de I
 Omdat dit de laatste week was, moesten we natuurlijk alles af maken. De laatste puntjes op de I, de laatste loodjes etc. Natuurlijk kwamen er veel bugs bij kijken, en moesten deze gefixed worden. En aangezien Inju ziek was, moesten Merlijn en ik de eerste paar dagen veel zelf doen.
+
 ### Poster
 Voor de expo op vrijdag, moesten we een poster maken die we konden gebruiken bij de presentatie. Ik had wat inspiratie opgezocht op internet, en ging aan de gang. Ik gebruikte de website natuurlijk ook als inspiratie. Tussendoor heb ik ook wat feedback aan die jongens gevraagd, en heb ik hem afgemaakt.
+
 ### Documentatie
 Er moesten documenten gemaakt worden voor dit project. Daarom zijn Merlijn en ik bezig geweest met de Design Rationale. De Product Biografie moest individueel, dus die kwam later pas.
 
@@ -77,6 +99,7 @@ Waarom alle prototypes er anders uitzien, zie je in de logboek.
 ![Prototype 1]()
 **Prototype 2**
 ![Prototype 2]()
+
 **Final prototype**
 Het uiteindelijke prototype. Hier hebben we heel veel veranderingen aan gemaakt, visueel en aan ingewikkelde code. Alles werkt nu, en is fijn om naar te kijken. Het uiteindelijke prototype/ product heeft ook een desktop versie, dat hadden de eerste paar nog niet namelijk, maar dit was wel van belang.
 ![Final prototype]()
@@ -93,21 +116,31 @@ We hadden aan het begin natuurlijk wat dingetjes samen gedaan. Het uitzoeken van
 Tussendoor was het veel individueel onderzoeken en aan onze eigen schets/ prototype werken. Iedereen had zijn eigen library om te onderzoeken en om mee te testen en iedereen was aan het uitzoeken wat we als uiteindelijke features konden gebruiken.
 Samen zijn we bij de meetings geweest. Ook hebben we elke ochtend afgesproken om met elkaar te bellen via Discord. Hier gingen we kijken wat iedereen had gemaakt de vorige dag en keken we wat iedereen apart ging doen. Als er vragen waren, konden deze gesteld worden tijdens het bellen. We waren wel allemaal vaak gemute, maar zodra er iets was, werd er meteen gepraat.
 Ook hadden we elke dinsdag een meeting met onze leraar Vasilis. De eerste weken hadden we op vrijdag een meeting met de opdrachtgever(s), en uiteindelijk was dat op donderdag.
+
 # Testen
 Omdat we aan het begin zo erg aan het worstelen waren met het concept, hebben we heel lang niet kunnen testen. We hadden namelijk elke keer andere opdrachten en concepten. Uiteindelijk hebben we tijdens de meetings ons concept laten zien, en hierop kregen wij dan feedback waarop we later konden itereren.
+
 # Voorbeeld code
 Hieronder zal ik even wat voorbeelden van code laten zien waar ik zelf heb aan gewerkt, wat in het eindproduct is gekomen.
+
 ## Augmented UI
 Joost dacht dat de style van Cyberpunk wel bij TWY zou passen. Hierop hebben wij schetsen voor gemaakt, en bedacht hoe we dit zouden implementeren. Met wat zoeken, zijn we de npm package augmented-ui tegen gekomen. Dit zorgt ervoor dat we makkelijker cyberpunk en sci-fi achtige ui elementen kunnen toevoegen.
 In de HTML voeg je aan het element waar je de styling op wilt, een nieuwe attribute toe. Hierin zet je je variables, die kan samen stellen op augmented-ui. Je kan er zelf voor kiezen of je een border, inlay of niks wilt. Deze code ziet er bijvoorbeeld als volgt uit:
-```js <div data-augmented-ui="tl-clip-y t-clip-x tr-2-clip-x border"></div> ```
+
+`js <div data-augmented-ui="tl-clip-y t-clip-x tr-2-clip-x border"></div> `
+
 Hier heeft het element dus een border en komt het element er als volgt uit te zien:
 ![Knopjes met AUI]()
+
 Om dit te customizen, kan je een aantal CSS properties toevoegen. Dit element maakt gebruik van:
+
 `css --aug-border-bg: white; `
+
 Dit maakt de border wit.
+
 ## Animaties
 Zodra er muziek wordt afgespeeld, worden er lichtjes geanimeerd. Dit gebeurd door een simpele CSS animatie, die wordt toegevoegd wanneer er muziek wordt afgespeeld.
+
 ```js
 @keyframes rainbow {
     0% {
@@ -139,8 +172,10 @@ Zodra er muziek wordt afgespeeld, worden er lichtjes geanimeerd. Dit gebeurd doo
     }
 }
 ```
+
 De animatie wordt door middel van JavaScript toegevoegd, omdat het pas moet gebeuren als er muziek wordt afgespeeld. De animatie veranderd de inset box-shadow van kleur en de positie, zodat het als disco ligt er uit komt te zien.
-```js 
+
+```css 
 .default {
     animation-iteration-count: infinite;
     animation-name: rainbow;
