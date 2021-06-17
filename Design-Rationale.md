@@ -39,7 +39,7 @@ blip.sampleLoader()
         .load();
 ```
 
-```
+```js
 var kick = blip.clip().sample('kick')
 
 kickBeat = blip.loop()
