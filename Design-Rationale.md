@@ -68,7 +68,36 @@ Zoals gezegd worden de drumpatterns en de bpm uit de globalscope meegegeven aan 
 
 ## Tone.js
 
+Tone.js is een grotere library waarmee je muziek kunt maken. Tone.js bied vele mogelijkheden maar wij gebruiken het alleen om melodietjes mee af te spelen en om effecten toe te voegen aan die melodieën. 
 
+
+```js
+let synth = new Tone.Synth({
+        oscillator: {
+            type: "fatsawtooth",
+            volume: -10
+        },
+        envelope: {
+            attack: 0.05,
+            decay: 0.5,
+            sustain: 0.5,
+            release: 1
+        }
+    }).toDestination();
+```
+
+```js
+sequenceOne = new Tone.Sequence(function (time, note) {
+        synth.triggerAttackRelease(note, 0.5);
+        console.log(note);
+    }, melody, '4n')
+```
+
+```js
+Tone.Transport.bpm.value = beatsPerMinute
+    Tone.Transport.start()
+    sequenceOne.start()
+```
 
 ## Complexe stylings onderdelen
 
