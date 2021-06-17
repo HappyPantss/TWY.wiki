@@ -4,17 +4,17 @@
 We begonnen het project met het elkaar te bespreken wat precies het concept was. We kregen namelijk een beschrijving van de wat de opdrachtgever graag zou willen als product. Onze opdrachtgever was Joost van Thunderboom Records. Zij zijn een onderzoeksplatform dat zich inzet voor de verantwoorde ontwikkeling en toepassing van kunstmatige intelligentie in de muziekindustrie. Dit doen zij door computer-gegenereerde robot artiesten en robot instrumenten te bouwen met hun partners. In dit project zou dat specifiek voor TWY zijn. Zij wilden graag dat wij een conversational interface voor TWY gingen maken. Hierin zouden haar toekomstige fans met haar kunnen chatten. Maar word dit dan een Instagram chatbot? Of kunnen we iets met spraak? Wat is haar tone of voice? En wat zijn de onderwerpen waar ze over praat? Dat waren een beetje de vragen van de opdrachtgever. De enige data die wij mee kregen was haar muziek en haar uiterlijk.
 
 ### Schetsen
-Na wat onderzoek, zijn we schetsen gaan maken voor het design. Dat deden we individueel in een gezamenlijk Figma project. Ik nam als eerst de style van de Thunderboom Records site als inspiratie en ben gaan bouwen. Zelf vond ik dat wat te saai, dus ben ik zelf een style gaan bedenken, wat ik bij TWY vond passen, en daar zijn deze schermen uitgekomen:
-![Eerste schetsen]()
+Na wat onderzoek, zijn we schetsen gaan maken voor het design. Dat deden we individueel in een gezamenlijk Figma project. Ik nam als eerst de style van de Thunderboom Records site als inspiratie en ben gaan bouwen. Zelf vond ik dat wat te saai, dus ben ik zelf een style gaan bedenken, wat ik bij TWY vond passen, en daar zijn deze schermen uitgekomen:<br>
+![Eerste schetsen]()<br>
 ![Tweede schetsen]()
 
 ### Eerste schetsen programmeren
-Na de schetsen ben ik maar gaan programmeren, want dan heb ik alvast iets voor als we verder gaan aan het eindproduct! En op het Web kan je natuurlijk beter interacteren dan op schets.
+Na de schetsen ben ik maar gaan programmeren, want dan heb ik alvast iets voor als we verder gaan aan het eindproduct! En op het Web kan je natuurlijk beter interacteren dan op schets.<br>
 ![Eerste prototype]()
 
 ### Wat moeten we nu?
 Na nader onderzoek, zijn we eruit gekomen dat een instagram chatbot niet mogelijk was, omdat Instagram dit niet toelaat. Het was wel mogelijk om een Facebook (messenger) bot of WhatsApp bot te maken. 
-En daar mee zijn wij naar Vasilis (onze coach voor dit project) gegaan, en hebben we deze ideeën voorgelegd. En daar hebben we gezegd dat dat niks word, omdat het buiten onze expertise ligt, en het sluit ook niet aan op wat we tijdens de minor geleerd hebben. Vasilis kwam met het idee om Yuri (een andere leraar, die verstand heeft van chatbots) een workshop aan ons te laten geven. In deze workshop hebben wij als eerst het concept omgebouwd naar iets duidelijker en leukers. Daarna heeft Yuri ons laten werken met Flow AI. Flow AI is een platform waarop je een visuele chatbot kan creëren voor Facebook, WhatsApp, Web en meer. Dus daar hebben wij die week mee gewerkt.
+En daar mee zijn wij naar Vasilis (onze coach voor dit project) gegaan, en hebben we deze ideeën voorgelegd. En daar hebben we gezegd dat dat niks word, omdat het buiten onze expertise ligt, en het sluit ook niet aan op wat we tijdens de minor geleerd hebben. Vasilis kwam met het idee om Yuri (een andere leraar, die verstand heeft van chatbots) een workshop aan ons te laten geven. In deze workshop hebben wij als eerst het concept omgebouwd naar iets duidelijker en leukers. Daarna heeft Yuri ons laten werken met Flow AI. Flow AI is een platform waarop je een visuele chatbot kan creëren voor Facebook, WhatsApp, Web en meer. Dus daar hebben wij die week mee gewerkt.<br>
 ![Flow AI]()
 
 ### Algemeen
@@ -25,7 +25,7 @@ Voor de rest als algemene klusjes, heb ik op mijn account de TWY repository gema
 Omdat we nu weten dat we verder gaan met een platform, zijn we gaan onderzoeken wat voor platforms er allemaal zijn wat betreft chatbots. Wat kan je er mee? Zijn er ook gratis bots naast veel betaalde? We hebben zelf niks geinstalleerd, maar zijn een aantal platforms tegengekomen. Zoals TensorFlow, Watermelon (betaald), Futy. 
 
 ### Nieuw onderzoek doen en nieuwe style schetsen maken
-In het gesprek met Joost, kwam hij met een style idee. Hij vind namelijk de styling van de game Cyberpunk bij TWY passen. Het idee van neon lichten sprak hem erg aan. Dus hier zijn we onderzoek naar gaan doen. We kwamen op wat websites voor inspiratie, en zijn gaan schetsen in Figma. Ik heb hier dus de website van Cyberpunk gebruikt voor de vierkanten met hoekjes.
+In het gesprek met Joost, kwam hij met een style idee. Hij vind namelijk de styling van de game Cyberpunk bij TWY passen. Het idee van neon lichten sprak hem erg aan. Dus hier zijn we onderzoek naar gaan doen. We kwamen op wat websites voor inspiratie, en zijn gaan schetsen in Figma. Ik heb hier dus de website van Cyberpunk gebruikt voor de vierkanten met hoekjes.<br>
 ![Cyber style schets]()
 
 ### Workshop van Yuri
@@ -42,7 +42,7 @@ Terwijl Merlijn bezig was met Flow AI, ben ik onderzoek gaan doen naar welke aud
 Na wat gespeel met Flow AI, kwamen we erachter dat je geen npm packages konden gebruiken, wat wij wel graag wilden, want we hadden wat gevonden om muziek mee te maken. Omdat Flow AI het niet werd, hebben we gezegd dat we iets zelf gingen maken, en dat we het chatbot idee opzij gingen leggen, maar wel het Flow AI gedeelte nog konden laten zien aan Joost (de opdrachtgever).
 
 ### Nieuwe schetsen als prototype maken
-Omdat Joost vorige week had gezegd dat hij Cyberpunk style leuk vond passen bij TWY, ben ik daarna meteen nieuwe schetsen gaan maken. Om dit wat leuker te maken, en interactiever, ben ik dit gaan programmeren. Ook om te spelen met andere cyberpunk aspecten.
+Omdat Joost vorige week had gezegd dat hij Cyberpunk style leuk vond passen bij TWY, ben ik daarna meteen nieuwe schetsen gaan maken. Om dit wat leuker te maken, en interactiever, ben ik dit gaan programmeren. Ook om te spelen met andere cyberpunk aspecten.<br>
 ![Prototype schets Cyberpunk]()
 
 ### Pizzicato proberen
@@ -86,22 +86,24 @@ Er moesten documenten gemaakt worden voor dit project. Daarom zijn Merlijn en ik
 # Iteraties
 ## Schetsen
 In de logboek/ proces kan je lezen waarom deze iteraties zijn gemaakt.
-**Schets 1**
-![Schets 1]()
-**Schets 2**
-![Schets 2()
-**Schets 3**
+
+**Schets 1**<br>
+![Schets 1]()<br>
+**Schets 2**<br>
+![Schets 2]()<br>
+**Schets 3**<br>
 ![Schets 3]()
 
 ## Prototype
 Waarom alle prototypes er anders uitzien, zie je in de logboek.
-**Prototype 1**
-![Prototype 1]()
-**Prototype 2**
+
+**Prototype 1**<br>
+![Prototype 1]()<br>
+**Prototype 2**<br>
 ![Prototype 2]()
 
 **Final prototype**
-Het uiteindelijke prototype. Hier hebben we heel veel veranderingen aan gemaakt, visueel en aan ingewikkelde code. Alles werkt nu, en is fijn om naar te kijken. Het uiteindelijke prototype/ product heeft ook een desktop versie, dat hadden de eerste paar nog niet namelijk, maar dit was wel van belang.
+Het uiteindelijke prototype. Hier hebben we heel veel veranderingen aan gemaakt, visueel en aan ingewikkelde code. Alles werkt nu, en is fijn om naar te kijken. Het uiteindelijke prototype/ product heeft ook een desktop versie, dat hadden de eerste paar nog niet namelijk, maar dit was wel van belang.<br>
 ![Final prototype]()
 
 # Concept
@@ -127,21 +129,25 @@ Hieronder zal ik even wat voorbeelden van code laten zien waar ik zelf heb aan g
 Joost dacht dat de style van Cyberpunk wel bij TWY zou passen. Hierop hebben wij schetsen voor gemaakt, en bedacht hoe we dit zouden implementeren. Met wat zoeken, zijn we de npm package augmented-ui tegen gekomen. Dit zorgt ervoor dat we makkelijker cyberpunk en sci-fi achtige ui elementen kunnen toevoegen.
 In de HTML voeg je aan het element waar je de styling op wilt, een nieuwe attribute toe. Hierin zet je je variables, die kan samen stellen op augmented-ui. Je kan er zelf voor kiezen of je een border, inlay of niks wilt. Deze code ziet er bijvoorbeeld als volgt uit:
 
-`js <div data-augmented-ui="tl-clip-y t-clip-x tr-2-clip-x border"></div> `
+```javascript
+<div data-augmented-ui="tl-clip-y t-clip-x tr-2-clip-x border"></div>
+```
 
-Hier heeft het element dus een border en komt het element er als volgt uit te zien:
+Hier heeft het element dus een border en komt het element er als volgt uit te zien:<br>
 ![Knopjes met AUI]()
 
 Om dit te customizen, kan je een aantal CSS properties toevoegen. Dit element maakt gebruik van:
 
-`css --aug-border-bg: white; `
+```css
+--aug-border-bg: white;
+```
 
 Dit maakt de border wit.
 
 ## Animaties
 Zodra er muziek wordt afgespeeld, worden er lichtjes geanimeerd. Dit gebeurd door een simpele CSS animatie, die wordt toegevoegd wanneer er muziek wordt afgespeeld.
 
-```js
+```css
 @keyframes rainbow {
     0% {
         box-shadow: inset 0 -60px 60px -30px red;
