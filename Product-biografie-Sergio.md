@@ -194,4 +194,17 @@ De animatie wordt door middel van JavaScript toegevoegd, omdat het pas moet gebe
 ![Rainbow](https://media2.giphy.com/media/Wl8LlfSVch8YPVHxIj/giphy.gif?cid=790b7611b1b928ff5ae5b558d46bfa8c0b8b06eb232ea222&rid=giphy.gif&ct=g)
 
 # Inspiratie
-We hebben natuurlijk als eerst de website van Thunderboom Records als inspiratie gebruikt.
+We hebben natuurlijk als eerst de website van [Thunderboom Records](https://www.thunderboomrecords.com/) als inspiratie gebruikt. Die was eenvoudig, met veel zwart en wit. 
+
+Daarna hebben ik de afbeeldingen van TWY gebruikt als inspiratie.<br><br>
+![TWY 1](https://i.imgur.com/j7vLxgH.png)<br><br>
+![TWY 2](https://i.imgur.com/yNKnNQ4.png)
+
+Daarna zijn we gaan zoeken naar Cyberpunk inspiratie en kwamen op de volgende afbeeldingen:<br><br>
+![Cyberpunk 1](https://i.imgur.com/zuCYhP2.png)<br><br>
+![Cyberpunk 1](https://i.imgur.com/7rwWWJc.jpg)
+
+Voor de rest nog de pagina's: 
+* [Pinterest](https://www.pinterest.dk/Robodragon13/cyberpunk-hud-computer/)
+* [Cyberpunk 2077 / Glitch Button](https://fiuce.com/ui-design/cyberpunk-2077-glitch-button/)
+* [Augmented UI](http://augmented-ui.com/)
