@@ -25,8 +25,8 @@
 :unicorn: [Product Biografie Sergio](https://github.com/HappyPantss/TWY/wiki/Product-biografie-Sergio)
 
 # Relfectie
-♦️ [Reflectie Inju](https://github.com/HappyPantss/TWY/wiki/Reflectie-Inju)
+🤯 [Reflectie Inju](https://github.com/HappyPantss/TWY/wiki/Reflectie-Inju)
 
-[Reflectie Merlijn](https://github.com/HappyPantss/TWY/wiki/Reflectie-Merlijn)
+🤯 [Reflectie Merlijn](https://github.com/HappyPantss/TWY/wiki/Reflectie-Merlijn)
 
-[Reflectie Sergio](https://github.com/HappyPantss/TWY/wiki/Reflectie-Sergio)
+🤯 [Reflectie Sergio](https://github.com/HappyPantss/TWY/wiki/Reflectie-Sergio)
