@@ -37,7 +37,7 @@ recorder.onresult = (event) => {
 };
 ```
 
-Deze code leest de stem van de  gebruiker uit en injecteert die tekst in een input veld.
+Deze code leest de stem van de gebruiker uit en injecteert die tekst in een input veld.
 
 ![concept 4](https://i.imgur.com/LxUoGJS.png)
 
@@ -48,27 +48,31 @@ Dit is hoe het kleine prototype uiteindelijk geworden is. Dit heb ik die vrijdag
 
 ## Week 2
 
-We wilden zelf later ook meer doen het echt maken van de chatbot want wat is een chatbot nou zonder een echt gesprek 
+We wilden zelf later ook meer doen het echt maken van de chatbot want wat is een chatbot nou zonder een echt gesprek. Toen hadden we namelijk nog in ons hoofd dat dat wel echt belangrijk was Ookal vond Joost het niet erg. 
 
-Op die donderdag hadden we de Workshop met Youri Westplat. Die kwam daar met het geniale idee om de chatbot in te zetten om een liedje te maken voor je moeder. Of voor ieder dan die me waar wilden. Hij legde ons uit hoe Flow AI werkt. Een service die artificial intellegende gebruikt om context en tekst te kunnen begrijpen. [Hier](https://github.com/HappyPantss/TWY/wiki/Flow.ai) een link naar de wiki pagina waar ik nader in ga op Flow AI en hoe ons prototype toen werkte. We wilden om muziek te laten afspelen een API gebruiken om samples uit op te halen. In ons Flow AI prototype deden we dat met zelf gemaakte beats in een app genaamd [Beadz](https://heydon.github.io/beadz-drum-machine/), dat had Youri ons ook laten zien. 
+Op die donderdag hadden we de Workshop met Youri Westplat. Die kwam daar met het geniale idee om de chatbot in te zetten om een liedje te maken voor je moeder. Of voor ieder dan die me waar wilden. Hij legde ons uit hoe Flow AI werkt. Een service die artificial intellegende gebruikt om context en tekst te kunnen begrijpen. [Hier](https://github.com/HappyPantss/TWY/wiki/Flow.ai) een link naar de wiki pagina waar ik nader in ga op Flow AI en hoe ons prototype toen werkte. We wilden om muziek te laten afspelen een API gebruiken om samples uit op te halen. 
 
-Ik heb daar die donderdag en de vrijdag voor het gesprek met Joost & Max vooral aan gewerkt. Dat was onze tweede iteratie
+Ik heb de donderdag en de vrijdag voor het gesprek met Joost & Max vooral aan gewerkt. Dat was onze tweede iteratie
 
-Joos 7 Max
+In ons Flow AI prototype deden we dat met zelf gemaakte beats in een app genaamd [Beadz](https://heydon.github.io/beadz-drum-machine/), dat had Youri ons ook laten zien. Ook liet hij [computoser](http://computoser.com/) zien. Dus wij dachten dat het wel goed zou komen met het automatisch laten genereren van muziek.
+
+Joos & Max vonden dat meteen ook al super vet om te zien. 
 
 ## Week 3
 
-Op de maandag van de derde week gingen we nog verder met de uitwerking van het Flow AI prototype. Waar ook hier liepen weer tegen een muur aan. We konden Flow AI niet integreren met een omgeving die we zelf konden maken. Het was ook bijna niet mogelijk om de styling zelf te doen met CSS. Alles moest via de tool van Flow AI. Ook was het probleem dat ik en de anderen ook maar geen grip kregen op een API waaruit je samples kon halen
+Op de maandag van de derde week gingen we nog verder met de uitwerking van het Flow AI prototype. Waar ook hier liepen weer tegen een muur aan. We konden Flow AI niet integreren met een omgeving die we zelf konden maken. Het was ook bijna niet mogelijk om de styling zelf te doen met CSS. Alles moest via de tool van Flow AI. Ook was het probleem dat ik en de anderen ook maar geen grip kregen op een API waaruit je samples kon halen. Die bestaan dus nog niet echt op dit moment.
 
-We legden onze bevindingen voor aan Vasilis voor en we hakten toen maar de knoop door om zelf met HTML, CSS en Javascript de muziek bot moesten gaan bouwen. We besloten om zelf maar muziek API's te onderzoeken en toen heb ik d
+We legden onze bevindingen voor aan Vasilis voor en we hakten toen maar de knoop door om zelf met HTML, CSS en Javascript de muziek bot moesten gaan bouwen. We besloten om zelf maar muziek API's te onderzoeken en toen heb ik drie libraries onderzocht. Dit was ook het omkeer punt en weer onderdeel van de derde iteratie, we moesten het nu zelf maken.
 
 Die week heb ik verder besteed aan onderzoek naar libraries die ons konden helpen met muziek maken. Eerst was dat [Bap](https://github.com/adamrenklint/bap). Een kleine library waar je samples mee kon inladen en loops en melodies mee maken. Door iets wat onduidelijke docuementatie en het feit dat er niet veel te voorschijn kwam in google als je een error had zorgde er voor dat ik niet echt verder kwam. Eerst lukte het niet om de npm package of de script link aan de praat te krijgen. En daarna lukte het ook niet om het werkend te krijgen met de uitleg uit de documentatie. Het kwam er ook min of meer op neer dat de code verouderd was en niet meer lekker werkte. De library is tenslotte ook zes jaar oud. Ik kwam ook nog een [presentatie](https://youtu.be/_irRu7FA7Zs) op Youtube tegen van de maker van de library waarin hij uitlegd hoe het werkt. Maar ook dat lukte me niet. 
 
-Toen kwam ik terecht top de library [Blip](https://jshanley.github.io/blip/). Deze deed eigenlijk bijna het zelfde als Bap alleen werkte het dit keer wel. Je kunt samples inladen en loops maken die je weer kunt combineren om een beat met meerdere instrumenten te maken.
+Toen kwam ik terecht top de library [Blip](https://jshanley.github.io/blip/). Deze deed eigenlijk bijna het zelfde als Bap alleen werkte het dit keer wel. Je kunt samples inladen en loops maken die je weer kunt combineren om een beat met meerdere instrumenten te maken. Het vette aan Blip is ook dat je op een overzichtelijke manier je eigen drum patterns kan maken.
 
 En om de melodieën te maken wild ik [Tone.js](https://tonejs.github.io/). Daar had ik in de derde week nog niet genoeg tijd voor maar de beat was dus al mogelijk. 
 
 Over de werking van Blip. en Tone.js heb ik een [artiekel](https://github.com/mbergevoet/weekly-nerd-2021/wiki/Web-Audio-API) geschreven voor de Weekly Nerd. De uitleg van hoe ik het gebruik in ons prototype is ook terug te lezen in de [design rationale](https://github.com/HappyPantss/TWY/wiki/Design-Rationale).
+
+tijdens het onderzoek naar de libraries heb ik ook nog een hoop samples verzameld die we ook gebruikt hebben in het uiteindelijke laatste prototype.
 
 Die vrijdag had ik blip dus aan de praat maar het was nog niet mogelijk om de melodie er over heen te spelen. Dat lieten we aan Joost en Max zien die al erg einthausiast waren dat het me was gelukt om muziek uit de browser te krijgen. Het was het plan voor de volgende week om alle losse dingen die Sergio, Inju en ik hadden gemaakt samen te voegen.
 
@@ -83,6 +87,42 @@ Inju heeft me later ook nog geholpen om verschillend melodiën te maken die ik k
 ```js
 const melody = ["E3", ["D3", "E3", "F3", "E3"], "B4", ["B2", "A2"], "A3", "B3", "C3", "B2"]
 ```
+
+Om tijd te besparen met het maken van specifieke stem commando's voor elk instrument kreeg ik het idee om de beats en de samples dan maar random te genereren. Dat was vrij simpel met een functie die ik vond die één random array kiest uit een groter array. Hier onder een snippet er van. En om te zorgen dat 
+
+```js
+const kickPatterns = [
+    [0, 1, 0, 0, 0, 1, 0, 0],
+    [0, 1, 0, 0, 1, 1, 0, 0],
+    [1, 1, 0, 0, 1, 1, 0, 0],
+    [0, 1, 0, 0, 0, 1, 1, 0]
+]
+
+let randomKick = kickPatterns[Math.floor(Math.random() * kickPatterns.length)]
+```
+
+En om de samples te randomizen bedacht ik een slimme manier. Elk sample heet kick1.wav of kick2.wav of snare4.wav of hihat7.wav. Omdat ik ze liet eindigen met een cijfer dacht ik. Wat nou als ik een nummer genereer tussen de 1 en de hoeveel samples er van ook zijn van een bepaald instrument. In hetgeval van de kick zijn dat er acht. Dus genereer ik een random nummer tussen de 1 en de 8 die ik injecteer met een string literal op te plek waar ik de samples inlaad. Dat herhaal ik dan ook voor de snare en de hihat.
+
+```js
+let underEight = Math.floor(Math.random() * 8) + 1
+let underThirteen = Math.floor(Math.random() * 13) + 1
+let underFive = Math.floor(Math.random() * 5) + 1
+
+...
+
+blip.sampleLoader()
+        .samples({
+            'kick': `./sounds/kick${randomEight}.wav`,
+            'snare': `./sounds/snare${randomThirteen}.wav`,
+            'hihat': `./sounds/hihat${randomFive}.wav`,
+        })
+        .done(loaded)
+        .load();
+```
+
+Nu werkt het dus zo dat elke keer als je de pagina refresht er een nieuw sample word gebruikt voor elk instrument.
+
+Helaas was er die week geen gesprek met Joost en Max, die hadden op het laatste moment afgezegd omdat ze druk waren met andere dingen. Wij vonden dat best jammer omdat we al weer ontzettend ver waren gekomen ten opzichte van de meeting van de week er voor.
 
 ## Week 5
 
