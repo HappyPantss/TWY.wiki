@@ -5,17 +5,17 @@ We begonnen het project met het elkaar te bespreken wat precies het concept was.
 
 ### Schetsen
 Na wat onderzoek, zijn we schetsen gaan maken voor het design. Dat deden we individueel in een gezamenlijk Figma project. Ik nam als eerst de style van de Thunderboom Records site als inspiratie en ben gaan bouwen. Zelf vond ik dat wat te saai, dus ben ik zelf een style gaan bedenken, wat ik bij TWY vond passen, en daar zijn deze schermen uitgekomen:<br>
-![Eerste schetsen]()<br>
-![Tweede schetsen]()
+![Eerste schetsen](https://i.imgur.com/pkVC95h.png)<br>
+![Tweede schetsen](https://i.imgur.com/rQuXKBu.png)
 
 ### Eerste schetsen programmeren
 Na de schetsen ben ik maar gaan programmeren, want dan heb ik alvast iets voor als we verder gaan aan het eindproduct! En op het Web kan je natuurlijk beter interacteren dan op schets.<br>
-![Eerste prototype]()
+![Eerste prototype](https://i.imgur.com/biITlfr.png)
 
 ### Wat moeten we nu?
 Na nader onderzoek, zijn we eruit gekomen dat een instagram chatbot niet mogelijk was, omdat Instagram dit niet toelaat. Het was wel mogelijk om een Facebook (messenger) bot of WhatsApp bot te maken. 
 En daar mee zijn wij naar Vasilis (onze coach voor dit project) gegaan, en hebben we deze ideeën voorgelegd. En daar hebben we gezegd dat dat niks word, omdat het buiten onze expertise ligt, en het sluit ook niet aan op wat we tijdens de minor geleerd hebben. Vasilis kwam met het idee om Yuri (een andere leraar, die verstand heeft van chatbots) een workshop aan ons te laten geven. In deze workshop hebben wij als eerst het concept omgebouwd naar iets duidelijker en leukers. Daarna heeft Yuri ons laten werken met Flow AI. Flow AI is een platform waarop je een visuele chatbot kan creëren voor Facebook, WhatsApp, Web en meer. Dus daar hebben wij die week mee gewerkt.<br>
-![Flow AI]()
+![Flow AI](https://i.imgur.com/1qB1KYM.png)
 
 ### Algemeen
 Voor de rest als algemene klusjes, heb ik op mijn account de TWY repository gemaakt op GitHub, om hier onze documentatie op te slaan en de code op te slaan. Hier hebben we wat standaard dingen opgeschreven over de opdracht.
@@ -26,7 +26,7 @@ Omdat we nu weten dat we verder gaan met een platform, zijn we gaan onderzoeken 
 
 ### Nieuw onderzoek doen en nieuwe style schetsen maken
 In het gesprek met Joost, kwam hij met een style idee. Hij vind namelijk de styling van de game Cyberpunk bij TWY passen. Het idee van neon lichten sprak hem erg aan. Dus hier zijn we onderzoek naar gaan doen. We kwamen op wat websites voor inspiratie, en zijn gaan schetsen in Figma. Ik heb hier dus de website van Cyberpunk gebruikt voor de vierkanten met hoekjes.<br>
-![Cyber style schets]()
+![Cyber style schets](https://i.imgur.com/SRwWkKp.png)
 
 ### Workshop van Yuri
 Op donderdag kregen we de workshop van Yuri. Deze workshop kregen we, omdat we heel erg vast zaten in het proces. We wisten niet hoe we verder moesten, want een hele AI bot zelf maken was veelte moeilijk, we wisten niet of we misschien Python mochten gebruiken, Instagram bots mochten niet en we hadden geen idee of we de opdracht mochten veranderen. Met de workshop begonnen we met de opdracht redesignen. De opdrachtgever zelf was heel erg vaag in het beschrijven wat hij nou precies wilde als product. Daarom hadden Yuri en Vasilis besloten om het concept om te gooien. Niet helemaal een nieuw product verzinnen, maar iets waar we een chatbot mee konden combineren. Toen kwamen we op het idee om TWY een nummer te laten maken voor de fans. Je moest dus tegen TWY gaan praten, en hieruit kreeg je een nummer ‘geschreven’ door TWY. Hier hadden we wat onderzoek en brainstorm methodes op los gegooid en wisten we wat we gingen doen. Toen we dat wisten, ging Yuri over Flow AI uitleggen. Dit zou erg simpel zijn, en hiermee konden we iets maken. We konden zelfs API’s gebruiken!
@@ -43,7 +43,7 @@ Na wat gespeel met Flow AI, kwamen we erachter dat je geen npm packages konden g
 
 ### Nieuwe schetsen als prototype maken
 Omdat Joost vorige week had gezegd dat hij Cyberpunk style leuk vond passen bij TWY, ben ik daarna meteen nieuwe schetsen gaan maken. Om dit wat leuker te maken, en interactiever, ben ik dit gaan programmeren. Ook om te spelen met andere cyberpunk aspecten.<br>
-![Prototype schets Cyberpunk]()
+![Prototype schets Cyberpunk](https://i.imgur.com/Tvnubfw.png)
 
 ### Pizzicato proberen
 Na het onderzoeken van muziek/ audio packages en API’s zijn we op een lijst gekomen met wat voorbeelden. Daar hebben we allemaal 1 van uit gepakt, en die zijn we gaan testen, kijken of we er wat leuks mee konden maken. Ik had de package [Pizzicato]( https://alemangui.github.io/pizzicato/) gekozen. Pizzicato.JS is een web audio Javascript Library. Ze kijken specifiek naar het makkelijk maken van het maken en manipuleren van geluid via de Web Audio API. Ik vond het zelf heel tof om mee te werken, want je kon met deze package hele leuke effecten toevoegen.
@@ -88,23 +88,25 @@ Er moesten documenten gemaakt worden voor dit project. Daarom zijn Merlijn en ik
 In de logboek/ proces kan je lezen waarom deze iteraties zijn gemaakt.
 
 **Schets 1**<br>
-![Schets 1]()<br>
+![Schets 1](https://i.imgur.com/pkVC95h.png)<br>
 **Schets 2**<br>
-![Schets 2]()<br>
+![Schets 2](https://i.imgur.com/rQuXKBu.png)<br>
 **Schets 3**<br>
-![Schets 3]()
+![Schets 3](https://i.imgur.com/SRwWkKp.png)
 
 ## Prototype
 Waarom alle prototypes er anders uitzien, zie je in de logboek.
 
 **Prototype 1**<br>
-![Prototype 1]()<br>
-**Prototype 2**<br>
-![Prototype 2]()
+![Prototype 1](https://i.imgur.com/biITlfr.png)<br>
 
-**Final prototype**
+**Prototype 2**<br>
+![Prototype 2](https://i.imgur.com/Tvnubfw.png)
+
+**Final prototype**<br>
 Het uiteindelijke prototype. Hier hebben we heel veel veranderingen aan gemaakt, visueel en aan ingewikkelde code. Alles werkt nu, en is fijn om naar te kijken. Het uiteindelijke prototype/ product heeft ook een desktop versie, dat hadden de eerste paar nog niet namelijk, maar dit was wel van belang.<br>
-![Final prototype]()
+![Final prototype Mobiel](https://i.imgur.com/CyNaA65.png)<br>
+![Final prototype Desktop](https://i.imgur.com/CmZQTrt.png)
 
 # Concept
 Na de onderzoek -en concept fasen zijn we zelf gaan bouwen en hebben we een aantal dingen laten vallen. Zo zijn we wel een chatbot gaan maken maar dan zonder Artificial Intelligence. De antwoorden van TWY zijn dus statisch maar wel te bewerken. Maar de hoofd functionaliteit is dat door te praten met TWY je je eigen unieke muziek kunt maken. Er zijn een aantal spraak commando’s die je kunt zeggen tegen TWY. Je kunt beginnen met een beat maken, die kan je langzamer of sneller later af laten spelen. Dan kun je er een melodie aan toevoegen, die kan ook langzamer of sneller en als laatste kun je nog een effect over de melodie heen zetten. Elke keer als je de pagina herlaad is de combinatie van de de beat en de melodie uniek. Er wordt een random drum patroon en samples ingeladen en de melodie is ook elke keer random. Voor nu is het effect dat over de melodie gezet kan worden elke keer hetzelfde.
@@ -134,7 +136,7 @@ In de HTML voeg je aan het element waar je de styling op wilt, een nieuwe attrib
 ```
 
 Hier heeft het element dus een border en komt het element er als volgt uit te zien:<br>
-![Knopjes met AUI]()
+![Knopjes met AUI](https://i.imgur.com/dJtkIiX.png)
 
 Om dit te customizen, kan je een aantal CSS properties toevoegen. Dit element maakt gebruik van:
 
@@ -188,4 +190,7 @@ De animatie wordt door middel van JavaScript toegevoegd, omdat het pas moet gebe
     animation-duration: 3s;
 }
 ```
+
+![Rainbow](https://i.imgur.com/IgZeXNn.mp4)
+
 # Inspiratie
