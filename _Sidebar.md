@@ -22,4 +22,9 @@
 
 :pizza: [Product Biografie Merlijn](https://github.com/HappyPantss/TWY/wiki/Product-biografie-Merlijn) 
 
-:unicorn: [Product Biografie Sergio](https://github.com/HappyPantss/TWY/wiki/Product-biografie-Sergio) 
+:unicorn: [Product Biografie Sergio](https://github.com/HappyPantss/TWY/wiki/Product-biografie-Sergio)
+
+# Relfectie
+[Reflectie Inju](https://github.com/HappyPantss/TWY/wiki/Reflectie-Inju)
+[Reflectie Merlijn](https://github.com/HappyPantss/TWY/wiki/Reflectie-Merlijn)
+[Reflectie Sergio](https://github.com/HappyPantss/TWY/wiki/Reflectie-Sergio)
