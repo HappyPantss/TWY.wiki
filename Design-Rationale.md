@@ -18,6 +18,9 @@ Als alle lagen van de muziek zijn toegevoegd en er geen commando’s meer over z
 
 De applicatie werkt volledig op desktop, mobiel en alles daar tussen in. 
 
+![desktop](https://i.imgur.com/dWOqeT3.png)
+<img src="https://i.imgur.com/hmCGryQ.png" width="300">
+
 # Uitleg van de code
 
 ## Speech recognition
@@ -38,11 +41,15 @@ Je kan de functies op bepaalde manieren schrijven, en om als voorbeeld te nemen 
 
 **Optie 1**
 
-`recognition.onresult = function(event) { ... }`
+```js
+recognition.onresult = function(event) { ... }
+```
 
 **Optie 2**`
 
-`recognition.addEventListener('result', (e) => { ... }`
+```js
+recognition.addEventListener('result', (e) => { ... }
+```
 
 Speech recognition zou niks zijn als we niet de woorden konden uitlezen. Daarom komt er nog flink wat logica aan te pas om de verschillende stem commando's te kunnen herkennen.
 
