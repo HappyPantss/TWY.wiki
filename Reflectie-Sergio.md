@@ -40,16 +40,16 @@ Voor de rest qua technische dingen, ben ik vooral bezig geweest met de CSS. Daar
 
 # Hoe hebben de vakken van de minor mij geholpen bij dit project?
 ## Web App From Scratch
-Het idee van Web App From Scratch was dat je zonder gekke frameworks en/ of libraries ging werken. En in dit project hebben wij zonder frameworks gewerkt, maar hebben we wel libraries gebruikt. Maar voor de rest was alles vanilla HTML, CSS en JavaScript. Ook maken we gebruik van een API, de Web Audio API.
+Het idee van Web App From Scratch was dat je zonder gekke frameworks en/ of libraries ging werken. En in dit project hebben wij zonder frameworks gewerkt, maar hebben we wel libraries gebruikt. Maar voor de rest was alles vanilla HTML, CSS en JavaScript. Ook maken we gebruik van een API, de Web Audio API. Tevens manipuleren wij wel bepaalde data door het soms wel of niet te renderen.
 
 ## CSS to the Rescue
-Mijn tijd tijdens dit project heb ik voornamelijk doorgebracht in de CSS file. Ik heb zo veel mogelijk geprobeerd om zonder media queries te werken, maar dit moest evenlater wel helaas. Omdat we het op mobiel iets anders uit wilden laten zien natuurlijk. Ook heb ik animaties gemaakt, waar ik wat over heb geleerd tijdens dit vak. Ook maken we gebruik van root kleuren. En een mooie functie die gebruikt is, is `clamp()`.
+Mijn tijd tijdens dit project heb ik voornamelijk doorgebracht in de CSS file. Ik heb zo veel mogelijk geprobeerd om zonder media queries te werken, maar dit moest evenlater wel helaas. Omdat we het op mobiel iets anders uit wilden laten zien natuurlijk. Ook heb ik animaties gemaakt, waar ik wat over heb geleerd tijdens dit vak. Ook maken we gebruik van root kleuren. En een mooie functie die gebruikt is, is `clamp()`. Ook box-shadow heb ik hier veel gebruikt. En gebruik ik allemaal verschillende soorten kleuren codes, zelfs hsl!
 
 ## Progressive web App
 Door de moeilijkheden die wij aan het begin hadden, hebben we voor het eindproduct iets te weinig tijd gehad eigenlijk. Want wat we nog graag wilden toevoegen, is het gebruik van een database. En daar heb je natuurlijk een server voor nodig. En die hebben we er nu niet in, omdat het simpel gezegd niet nodig was voor wat we nu hebben. Ook hebben we geen Service Worker toegevoegd. Wel hebben we CSS animaties waar het kon, dit scheelt veel JavaScript code, en dat maakt de site iets meer optimized.
 
 ## Browser Technologies
-We hebben wat betreft Browser Technologies gekeken naar een redelijk semantische website. Ook werkt de site nogsteeds wanneer je alleen CSS uitzet. Maar niet als je JavaScript uitzet, wat logisch is, want we gebruiken alleen spraak wat betreft input.
+We hebben wat betreft Browser Technologies gekeken naar een redelijk semantische website. Ook werkt de site nogsteeds wanneer je alleen CSS uitzet. Maar niet als je JavaScript uitzet, wat logisch is, want we gebruiken alleen spraak wat betreft input. Ook maken we zoals eerder gezegd, de Web Audio API en 2 libraries. Tone.JS en Blip.JS.
 
 ## Real-Time Web
 Helaas hebben we niks wat betreft Real Time. Dat komt omdat het niet nodig is met ons concept.
