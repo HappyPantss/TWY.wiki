@@ -1,5 +1,5 @@
 # 🎁 Inhoudsopgave
-* [Logboek / Proces](https://github.com/HappyPantss/browser-technologies-2021#-live-versie)
+* [Logboek / Proces](https://github.com/HappyPantss/TWY/wiki/Product-biografie-Sergio#logboek--proces)
   * [Week 1](https://github.com/HappyPantss/TWY/wiki/Product-biografie-Sergio#week-1)
   * [Week 2](https://github.com/HappyPantss/TWY/wiki/Product-biografie-Sergio#week-2)
   * [Week 3](https://github.com/HappyPantss/TWY/wiki/Product-biografie-Sergio#week-3)
