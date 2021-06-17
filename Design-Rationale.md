@@ -22,6 +22,12 @@ De applicatie werkt volledig op desktop, mobiel en alles daar tussen in.
 
 ## Speech recognition
 
+```js
+var SpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition
+var recognition = new SpeechRecognition()
+recognition.interimResults = true
+```
+
 ## Blip.
 
 ## Tone.js
