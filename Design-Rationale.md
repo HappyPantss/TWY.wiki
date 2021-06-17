@@ -30,6 +30,8 @@ recognition.interimResults = true
 
 ## Blip.
 
+Blip is een kleine library die we gebruiken om audio samples in te laden en om de drum loops mee te maken. Blip gebruiken we binnen een functie die wordt aangeroepen zodra een keyword wordt herkent in de speech recognition en de muziek dus begint met spelen. 
+
 ```js
 blip.sampleLoader()
         .samples({
@@ -39,21 +41,27 @@ blip.sampleLoader()
         .load();
 ```
 
-```js
-var kick = blip.clip().sample('kick')
+Eerst worden de samples ingeladen, in dit geval zijn dat `.wav` bestanden. Blip laadt de bestanden asynchroon in. Als die zijn ingeladen wordt de functie `loaded()` aangeroepen. Dit is eigenlijk de plek waar je iets kunt doen met de samples. Eerst moeten ze in een variabele gestopt worden. Daarna maken we er een loop mee. Binnen de loop zijn er drie aanpasbare functietjes. De eerste is het tempo of de snelheid van de loop, dit is een waarde die word uitgedrukt in beats per minute (bpm). Dan is er data. Hierin heef je aan op welk moment het sample moet worden afgespeeld. Dit kan een array zijn met 1 en 0 waarden waarbij 1 betekend dat het sample dan moet af spelen. In ons geval halen we deze uit de global scope omdat ze daar éénmalig random worden gegenereerd. Als als laatste is er de tick, hierin zeg je dus welk sample moet afspelen en worden het tempo en de data gebundeld tot een functionerende loop.
 
-kickBeat = blip.loop()
-            .tempo(beatsPerMinute)
-            .data(randomKickPattern)
-            .tick(function (t, d) {
-                if (d) {
-                    kick.play(t)
-                }
-            });
+Met de functies `.start()` en `.stop()` kunnen we de loop starten en stoppen. In het voorbeeld hebben we ook nog loops voor de snaredrum en hihat die op he zelfde moment worden afgespeeld zodat het lijkt alsof het één beat is.
+
+```js
+function loaded() {
+  var kick = blip.clip().sample('kick')
+
+  kickBeat = blip.loop()
+     .tempo(beatsPerMinute)
+     .data(randomKickPattern)
+     .tick(function (t, d) {
+       if (d) {
+          kick.play(t)
+               }
+       })
 
 kickBeat.start()
 
 kickBeat.stop()
+}
 ```
 
 ## Tone.js
