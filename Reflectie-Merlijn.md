@@ -2,19 +2,19 @@
 
 Reflecteer systematisch aan de hand van de vak-rubrics schrijf je welke vakken wel of niet aan bod zijn gekomen en waarom
 
-**Webapp from scratch**
+## Webapp from scratch
 Appenden van elementen en de dom manipuleren
 Kleine libraries gebruikt
 
-**CSS to the rescue**
+## CSS to the rescue
 Nieuwe technieken gebruikt die we geleerd hebben tijdens het vak
 Animations, linear gradients, box-shadows
 
-**Human Centered design**
+## Human Centered design
 Prioritise identity
 Spraak herkenning
 
-Browser technologies
+## Browser technologies
 Opgebouwt uit drie lagen
 
 # Verbeter punten
