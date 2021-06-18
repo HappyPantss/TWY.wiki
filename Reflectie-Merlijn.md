@@ -6,8 +6,7 @@ Het merendeel van de vakken heb ik niet gebruikt in de meesterproef. Dat had dee
 
 ## Webapp from scratch
 
-Appenden van elementen en de dom manipuleren
-Tijdens web app from scratch ging het natuurlijk om het gebruiken van een API en daar code omheen maken die het laat zien. Vooral DOM manipulatie dus. Vooral elementen aanmaken, vullen met tekst en  appenden naar de parent. Zo werkt onze chat functie ook. Alleen worden de antwoorden die TWY geregeld mrt behulp van onze spraakherkenning.
+Tijdens web app from scratch ging het natuurlijk om het gebruiken van een API en daar code omheen maken die het laat zien. Vooral DOM manipulatie dus. Vooral elementen aanmaken, vullen met tekst en appenden naar de parent. Zo werkt onze chat functie ook. Alleen worden de antwoorden die TWY geregeld mrt behulp van onze spraakherkenning.
 We hebben geen rest api gebruikt om data op te halen. Daar was geen nootzaak voor. Ik heb wel onderzocht of we een muziek sample API konden gebruiken maar die bestaan dus niet.
 
 ## CSS to the rescue
