@@ -149,3 +149,12 @@ Op de website van [augemented-ui](https://augmented-ui.com/) zagen we ook nog ee
 
 De logica van het aanpassen van de speech recognition moest ook nog worden aangepast. We wilden het namelijk zo makkelijk mogelijk maken voor Joost & Max om de termen waarop TWY reageerd zelf aan te kunnen passen. Daarvoor hadden we een slimme contructie bedacht met array's waar we over heen konden loopen om te kijken of wat jij zegt overeen komt met wat er in die array's staat. Daarvoor verwijs ik ook graag door naar de [design rationale](https://github.com/HappyPantss/TWY/wiki/Design-Rationale) omdat het daar in mee detail staat uitgelegd.
 
+
+## Planning
+
+In het begin was het erg lastig om een planning te maken omdat ons concept steeds werd aangepast. Het eerste prototype was maar een opzetje, met het Flow AI prototype konden we ook niet echt verder plannen en was het lastig om meerdere personen er aan te laten werken, en vervolgens had iedereen zijn eigen onderdeel opzicht genomen om te onderzoeken toen we er achter kwamen dat we wel helemaal zelf iets moesten gaan bouwen. Het was daar door er warrig. MAar toen we eenmaal alles bij elkaar hadden gezet hadden we wel een idee hoe het moest gaan tot de oplevering. 
+
+Eerst de losse dingen samenvoegen, zoals ik als zei, De UI van Sergio, de voice reconginition was Inju en mijn deel over het muziek maken en de melodieën maken. Toen we dat steeds meer bij elkaar kwam bleef de taakverdeling min of meer het zelfde. Sergio werkte nog steeds vooral aan de UI en ik probeerde de logica ca van het muziek maken zo goed mogelijk op te splitsen en slim in de delen in functies en modules. Die taak verdeling werkte goed.
+
+Elke week als we met Joost een meeting hadden gehad bespraken we ook met hem wat onze ideeën voor de week er na zouden worden zodat hij ook een beeld kreeg van waar in het proces we zaten. Ik heb ze ook op de hoogte gehouden van onze voortgang per mail op sommige punten.  Ook hielp het sturen van Vasillis bij de coach gesprekken goed. Hij kwam met ideeën over dingen die we konden onderzoeken en uittesten.
+ 
