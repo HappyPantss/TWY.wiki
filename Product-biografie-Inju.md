@@ -14,13 +14,19 @@ In de eerste week hebben we gekeken naar de case die vorige week aan ons gekoppe
 Na wat ideeën te hebben bedacht, kwamen we vooral op veel vragen. Deze hebben wij opgeschreven om de volgende dag te stellen aan Vasilis. Na dit gesprek wisten we veel beter wat de bedoeling was. We gingen schetsen om te kijken wat we konden verzinnen. Vervolgens hebben we een chatfunctionaliteit gemaakt waarbij je berichten kunt typen. De "bot" reageert hierop aan de hand van de keywords die de gebruiker zegt.
 
 # Gesprek 1
-Dit was het eerste gesprek dat we af hadden gesproken met Joost en Max. Helaas kon Max er deze week niet bij zijn. Behalve kennismaken hadden we ook veel vragen opgeschreven om te stellen bij dit gesprek, zodat we gerichter naar een oplossing konden zoeken. Nadat al onze vragen waren beantwoord en we onze chatfunctionaliteit hadden laten zien zijn we opnieuw aan de slag gegaan. Joost had een Instagram bot in gedachten, omdat dit makkelijk bijhouden was en goed te vinden voor fans. We hebben van tevoren gezegd dat dit niet binnen ons vakgebied valt, maar we willen het wel een kans geven. We zijn op onderzoek gegaan naar de mogelijkheden in chatbots, welke technologie erachter zit en hoe het werkt. Ik heb tutorials gekeken om te begrijpen hoe een chatbot op verschillende manieren kan werken. Zo kan ik beter bepalen welke techniek het beste past bij de behoeften van onze opdrachtgever. Ik heb tutorials gekeken over:
+Dit was het eerste gesprek dat we af hadden gesproken met Joost en Max. Helaas kon Max er deze week niet bij zijn. Behalve kennismaken hadden we ook veel vragen opgeschreven om te stellen bij dit gesprek, zodat we gerichter naar een oplossing konden zoeken. Nadat al onze vragen waren beantwoord en we onze chatfunctionaliteit hadden laten zien zijn we opnieuw aan de slag gegaan. Joost had een Instagram bot in gedachten, omdat dit makkelijk bijhouden was en goed te vinden voor fans. We hebben van tevoren gezegd dat dit niet binnen ons vakgebied valt, maar we willen het wel een kans geven.
+
+#Instagram ChatBot
+Tijdens ons onderzoek kwamen we erachter dat Instagram hele strenge regels heeft wat betreft Instagram bots. Ook is er geen API die we kunnen gebruiken. Om een Instagram bot te coderen kunnen we het beste Python gebruiken, omdat dit beter ondersteund wordt door Instagram. Ik had al eerder in Python gewerkt, waarbij ik enige ervaring op had gedaan. Mijn andere teamgenoten hadden echter geen ervaring met Python, dus hebben we besloten volgende week op zoek te gaan naar alternatieven.
+
+
+# Week 2
+We zijn op onderzoek gegaan naar de mogelijkheden in chatbots, welke technologie erachter zit en hoe het werkt. Ik heb tutorials gekeken om te begrijpen hoe een chatbot op verschillende manieren kan werken. Zo kan ik beter bepalen welke techniek het beste past bij de behoeften van onze opdrachtgever. Ik heb tutorials gekeken over:
 - [TensorFlow](https://www.youtube.com/watch?v=Ua1pgeWg6vw&t=107s)
 - [Javascript](https://www.youtube.com/watch?v=g9SewnLpTE0)
 - [Super ChatBot](https://www.youtube.com/watch?v=3TwF4mFpIHQ)
 - [Python](https://www.youtube.com/watch?v=1lwddP0KUEg)
 - [NodeJs](https://www.youtube.com/watch?v=0NXqwT3Y09E&t=173s)
-# Week 2
 # Week 3
 # Week 4
 # Week 5
