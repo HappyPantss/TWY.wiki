@@ -16,7 +16,7 @@ Na wat ideeën te hebben bedacht, kwamen we vooral op veel vragen. Deze hebben w
 # Gesprek 1
 Dit was het eerste gesprek dat we af hadden gesproken met Joost en Max. Helaas kon Max er deze week niet bij zijn. Behalve kennismaken hadden we ook veel vragen opgeschreven om te stellen bij dit gesprek, zodat we gerichter naar een oplossing konden zoeken. Nadat al onze vragen waren beantwoord en we onze chatfunctionaliteit hadden laten zien zijn we opnieuw aan de slag gegaan. Joost had een Instagram bot in gedachten, omdat dit makkelijk bijhouden was en goed te vinden voor fans. We hebben van tevoren gezegd dat dit niet binnen ons vakgebied valt, maar we willen het wel een kans geven.
 
-#Instagram ChatBot
+## Instagram ChatBot
 Tijdens ons onderzoek kwamen we erachter dat Instagram hele strenge regels heeft wat betreft Instagram bots. Ook is er geen API die we kunnen gebruiken. Om een Instagram bot te coderen kunnen we het beste Python gebruiken, omdat dit beter ondersteund wordt door Instagram. Ik had al eerder in Python gewerkt, waarbij ik enige ervaring op had gedaan. Mijn andere teamgenoten hadden echter geen ervaring met Python, dus hebben we besloten volgende week op zoek te gaan naar alternatieven.
 
 
