@@ -27,6 +27,8 @@ We zijn op onderzoek gegaan naar de mogelijkheden in chatbots, welke technologie
 - [Super ChatBot](https://www.youtube.com/watch?v=3TwF4mFpIHQ)
 - [Python](https://www.youtube.com/watch?v=1lwddP0KUEg)
 - [NodeJs](https://www.youtube.com/watch?v=0NXqwT3Y09E&t=173s)
+
+
 # Week 3
 # Week 4
 # Week 5
