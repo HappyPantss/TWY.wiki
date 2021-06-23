@@ -1,6 +1,6 @@
 # Inhoudsopgave
 
-1. Week 1
+1. [Week 1](https://github.com/HappyPantss/TWY/wiki/Product-biografie-Inju#week-1)
 2. Week 2
 3. Week 3
 4. Week 4
@@ -20,3 +20,7 @@ Dit was het eerste gesprek dat we af hadden gesproken met Joost en Max. Helaas k
 - [Super ChatBot](https://www.youtube.com/watch?v=3TwF4mFpIHQ)
 - [Python](https://www.youtube.com/watch?v=1lwddP0KUEg)
 - [NodeJs](https://www.youtube.com/watch?v=0NXqwT3Y09E&t=173s)
+# Week 2
+# Week 3
+# Week 4
+# Week 5
