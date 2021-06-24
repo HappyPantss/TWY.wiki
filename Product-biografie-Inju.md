@@ -138,6 +138,10 @@ export default App;
 ```
 Helaas leek React minder op vanilla Javascript dan ik dacht. We hadden te weinig tijd om zo'n grote nieuwe techniek te leren, dus besloot ik dit project te laten voor wat het is. Hij staat nu op [deze branch](https://github.com/HappyPantss/TWY/tree/chatbot) in het project.
 
+## Workshop Yuri
+Tijdens ons gesprek met Vasilis vorige week hebben wij een afspraak gemaakt met Yuri. Hij is een Human Agent Design expert en weet alles van digitale persoonlijkheden. Als iemand ons kan helpen bij dit project is hij het wel. Dit gesprek was erg nuttig. Yuri liet ons inzien dat gewoon een chatbot verschrikkelijk saai is. En waarom heeft Thunderboom Records een chatbot nodig? De technologie is net niet goed genoeg om lekker te werken op elk gebied, een hele persoonlijkheid opzetten kost enorm veel tijd en valt bovendien niet in ons vakgebied. Na een brainstorm sessie van 15 minuten kwamen we samen met Yuri op een goed idee. Wat nou als je muziek kunt maken met de chatbot, door middel van je stem?
+
+
 Flow AI workshop en flow AI prototype
 sound visualisation
 # Week 3
