@@ -13,7 +13,7 @@ In de eerste week hebben we gekeken naar de case die vorige week aan ons gekoppe
 > Op dit moment schrijft en produceert TWY haar eigen tekstenen muziek met behulp vankunstmatige intelligentie. Maar ze kan helaas nog geen gesprekken voeren met haar toekomstige fans. In dit project ga je onderzoek doen naar de beste manier om TWY te laten praten met haar toekomstige fans. Wordt het bijvoorbeeld een Instagram chatbot? Of kunnen we iets met spraak? Wat is haar tone of voice? En wat zijn de onderwerpen waar ze over praat? Samen met de oprichters van Thunderboom Records ga je aan de slag met deze vragen.
 Na wat ideeën te hebben bedacht, kwamen we vooral op veel vragen. Deze hebben wij opgeschreven om de volgende dag te stellen aan Vasilis. Na dit gesprek wisten we veel beter wat de bedoeling was. We gingen schetsen om te kijken wat we konden verzinnen. Vervolgens hebben we een chatfunctionaliteit gemaakt waarbij je berichten kunt typen. De "bot" reageert hierop aan de hand van de keywords die de gebruiker zegt.
 
-## Gesprek 1
+## Kennismaking (gesprek 1)
 Dit was het eerste gesprek dat we af hadden gesproken met Joost en Max. Helaas kon Max er deze week niet bij zijn. Behalve kennismaken hadden we ook veel vragen opgeschreven om te stellen bij dit gesprek, zodat we gerichter naar een oplossing konden zoeken. Nadat al onze vragen waren beantwoord en we onze chatfunctionaliteit hadden laten zien zijn we opnieuw aan de slag gegaan. Joost had een Instagram bot in gedachten, omdat dit makkelijk bijhouden was en goed te vinden voor fans. We hebben van tevoren gezegd dat dit niet binnen ons vakgebied valt, maar we willen het wel een kans geven.
 
 ## Instagram ChatBot
@@ -255,6 +255,9 @@ function drawVisualizer(bufferLength, x, barWidth, barHeight, dataArray) {
         ctx.restore()
     }
 }
+
+## Eerste stappen (gesprek 2)
+Tijdens de voorbereiding van dit gesprek hadden we een aantal technische vragen voor Max, maar helaas kon Max er dit gesprek ook niet bij zijn. In plaats daarvan hebben we onze progressie laten zien: een prototype in FlowAI, schermen uit Figma en een visualisatie van geluid met HTML, CSS en Javascript. Joost was erg enthousiast over onze vooruitgang en vond vooral het visuele heel interessant. Joost vind het belangrijk dat de gebruiker ook plezier heeft met TWY. Hij vond het idee van muziek maken met TWY geweldig en wilde dat wij hiermee verder gingen.
 ```
 # Week 3
 beetje flow ai, toch ander programma gebruiken
