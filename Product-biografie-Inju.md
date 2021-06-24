@@ -28,7 +28,8 @@ We zijn op onderzoek gegaan naar de mogelijkheden in chatbots, welke technologie
 - [Super ChatBot](https://www.youtube.com/watch?v=3TwF4mFpIHQ)
 - [Python](https://www.youtube.com/watch?v=1lwddP0KUEg)
 - [NodeJs](https://www.youtube.com/watch?v=0NXqwT3Y09E&t=173s)
-In mijn leerdoelen heb ik aangegeven dat ik een nieuwe technologie wil leren. Ik had veel gehoord over React, dus ik besloot daarmee aan de slag te gaan. Aan de hand van de tutorials ben ik begonnen met een chatbot in React.
+
+In mijn leerdoelen heb ik aangegeven dat ik een nieuwe technologie wil leren. Ik had veel gehoord over React, dus ik besloot daarmee aan de slag te gaan. Aan de hand van de tutorials ben ik begonnen met een chatbot in React. Het lukte aardig en ik ben ook best ver gekomen:
 ```Javascript
 import './App.css';
 
@@ -135,7 +136,7 @@ function ChatMessage(props) {
 
 export default App;
 ```
-
+Helaas leek React minder op vanilla Javascript dan ik dacht. We hadden te weinig tijd om zo'n grote nieuwe techniek te leren, dus besloot ik dit project te laten voor wat het is. Hij staat nu op [deze branch](https://github.com/HappyPantss/TWY/tree/chatbot) in het project.
 
 Flow AI workshop en flow AI prototype
 sound visualisation
