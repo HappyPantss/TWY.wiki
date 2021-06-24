@@ -395,7 +395,15 @@ Tijdens het gesprek met Vasilis werd ons [deze site](https://heydon.github.io/be
 
 3. [Beat 3 (120BPM)](https://heydon.github.io/beadz-drum-machine/?bpm=120&kick=%7B%22length%22%3A8%2C%22active%22%3A%5B1%2C5%5D%2C%22probable%22%3Atrue%2C%22probability%22%3A%7B%22chance%22%3A1%2C%22in%22%3A1%7D%2C%22overrides%22%3A%5B%5D%2C%22volume%22%3A100%2C%22fluctuationLevel%22%3A0%2C%22muted%22%3Afalse%7D&snare=%7B%22length%22%3A8%2C%22active%22%3A%5B%5D%2C%22probable%22%3Atrue%2C%22probability%22%3A%7B%22chance%22%3A1%2C%22in%22%3A1%7D%2C%22overrides%22%3A%5B%22kick%22%2C%22snare%20light%22%5D%2C%22volume%22%3A100%2C%22fluctuationLevel%22%3A40%2C%22muted%22%3Afalse%7D&snare%20light=%7B%22length%22%3A8%2C%22active%22%3A%5B%5D%2C%22probable%22%3Atrue%2C%22probability%22%3A%7B%22chance%22%3A1%2C%22in%22%3A1%7D%2C%22overrides%22%3A%5B%22kick%22%5D%2C%22volume%22%3A100%2C%22fluctuationLevel%22%3A60%2C%22muted%22%3Afalse%7D&hi%20hat=%7B%22length%22%3A8%2C%22active%22%3A%5B1%2C3%5D%2C%22probable%22%3Atrue%2C%22probability%22%3A%7B%22chance%22%3A1%2C%22in%22%3A1%7D%2C%22overrides%22%3A%5B%5D%2C%22volume%22%3A80%2C%22fluctuationLevel%22%3A60%2C%22muted%22%3Afalse%7D&ride=%7B%22length%22%3A8%2C%22active%22%3A%5B7%2C4%5D%2C%22probable%22%3Atrue%2C%22probability%22%3A%7B%22chance%22%3A1%2C%22in%22%3A1%7D%2C%22overrides%22%3A%5B%22hi%20hat%22%5D%2C%22volume%22%3A100%2C%22fluctuationLevel%22%3A40%2C%22muted%22%3Afalse%7D&crash=%7B%22length%22%3A8%2C%22active%22%3A%5B%5D%2C%22probable%22%3Afalse%2C%22probability%22%3A%7B%22chance%22%3A1%2C%22in%22%3A4%7D%2C%22overrides%22%3A%5B%22hi%20hat%22%2C%22ride%22%5D%2C%22volume%22%3A90%2C%22fluctuationLevel%22%3A40%2C%22muted%22%3Afalse%7D)
 
+## Experimenteren (Gesprek 3)
+Tijdens gesprek 3 hebben we kennis gemaakt met Max, 
+Ter voorbereiding van dit gesprek hebben we allemaal veel geëxperimenteerd. Ik ben aan de slag gegaan met een chatbot in Javascript, Merlijn is bezig geweest met een NPM package genaamd Blip en Sergio is verder gegaan met de styling.
+
 # Week 4
+
+## Code samenvoegen
+Vorige week hebben we 
+
 Melodien maken
 code samengevoegd
 Meeting Joost gaat niet door
