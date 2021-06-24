@@ -141,9 +141,12 @@ Helaas leek React minder op vanilla Javascript dan ik dacht. We hadden te weinig
 ## Workshop Yuri
 Tijdens ons gesprek met Vasilis vorige week hebben wij een afspraak gemaakt met Yuri. Hij is een Human Agent Design expert en weet alles van digitale persoonlijkheden. Als iemand ons kan helpen bij dit project is hij het wel. Dit gesprek was erg nuttig. Yuri liet ons inzien dat gewoon een chatbot verschrikkelijk saai is. En waarom heeft Thunderboom Records een chatbot nodig? De technologie is net niet goed genoeg om lekker te werken op elk gebied, een hele persoonlijkheid opzetten kost enorm veel tijd en valt bovendien niet in ons vakgebied. Na een brainstorm sessie van 15 minuten kwamen we samen met Yuri op een goed idee. Wat nou als je muziek kunt maken met de chatbot, door middel van je stem?
 
+Een grote vraag die wij tijdens dit gesprek hadden was de technologie. Is het verstandig om met Python aan de slag te gaan of kunnen we beter iets visueels gebruiken? Yuri had voor het gesprek al een framework laten zien, genaamd FlowAI. FlowAI is een Nederlands bedrijf dat zich specialiseert in het trainen van (chat)bots. Je kunt het programma woorden geven waar het op reageert. Op deze manier train je de bot om zelf na te denken.
 
-Flow AI workshop en flow AI prototype
-sound visualisation
+## Sound visualisation
+Terwijl Merlijn en Sergio bezig waren met FlowAI ben ik begonnen aan een sound-visualisation project. Hiervoor heb ik [deze video](https://www.youtube.com/watch?v=VXWvfrmpapI) gekeken. De video legt uit hoe je met Javascript en het Canvas element geluid kunt visualiseren. Dankzij deze video weten we nu ook hoe je geluid om kunt zetten in leesbare tekens (base64). Dit komt later goed van pas in ons eindproduct.
+
+
 # Week 3
 beetje flow ai, toch ander programma gebruiken
 blip en tone js onderzoek
