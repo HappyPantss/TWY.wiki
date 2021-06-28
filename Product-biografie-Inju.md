@@ -416,9 +416,9 @@ E5 D5 E5 F#5 E5 D5 B4
 
 B4 A4 B4 D5 C5 B4 G4
 
-Melodien maken
-code samengevoegd
-Meeting Joost gaat niet door
+## Prototype v1 (gesprek 4)
+Tijdens dit gesprek wilden we onze eerste versie van het prototype laten zien. Het begon eindelijk ergens op te lijken en we waren erg trots. Helaas Meldden Joost en Max zich af, 10 minuten voor de afgesproken tijd. Vervelend, want we hadden veel gehad aan hun feedback!
+
 # Week 5
 styling en bug fixes
 Zorgen dat spraakcommandos makkelijk aan te passen zijn
