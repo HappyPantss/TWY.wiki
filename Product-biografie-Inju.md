@@ -401,10 +401,20 @@ Tijdens gesprek 3 hebben we kennis gemaakt met Max. Ter voorbereiding van dit ge
 # Week 4
 
 ## Code samenvoegen
-Vorige week hebben we allemaal individueel gewerkt aan een feature. De chatbot die ik had gemaakt in Javascript was een goede basis voor onze applicatie. Dit was de week dat we al onze code wilden samenvoegen. We begonnen met Blip, een NPM package die Merlijn had onderzocht. Na wat opstart problemen is het ons gelukt om Blip toe te voegen.
+Vorige week hebben we allemaal individueel gewerkt aan een feature. De chatbot die ik had gemaakt in Javascript was een goede basis voor onze applicatie. Dit was de week dat we al onze code wilden samenvoegen. We begonnen met Blip, een NPM package die Merlijn had onderzocht. Na wat opstart problemen is het ons gelukt om Blip toe te voegen. De opbouw van de code is niet complex, maar koste wel veel tijd. Toen de chatbot en Blip goed samen werkten zijn we verder gegaan met stylen.
 
 ## Melodiën maken
+Blip is een NPM package die het makkelijk maakt om beats te maken. Dit is ook mogelijk in alleen Javascript, alleen klopt de timing dan niet. We willen voor onze applicatie niet alleen een beat hebben, maar ook een melodie. Hiervoor hebben we ToneJS gebruikt. Dit is een andere NPM package waarmee je gemakkelijk melodiën kunt maken met een rijk assortiment aan tonen.
 
+Ik heb vroeger in een band gezeten als gitarist en ik leer op dit moment ook piano, dus het werd mijn taak om de melodiën te maken. Ik heb mijn paino erbij gepakt en net zo lang gespeeld tot ik er een aantal had. Merlijn kwam op het idee om ook een meme nummer toe te voegen, om het luchtig te houden.
+
+C#4 D#4 G#3 D#4 F G#4 F#4 F C#4 D#4 G#3
+
+B4 G4 A4 E4 R  E4 G4 A4 A4 B4
+
+E5 D5 E5 F#5 E5 D5 B4
+
+B4 A4 B4 D5 C5 B4 G4
 
 Melodien maken
 code samengevoegd
@@ -414,3 +424,8 @@ styling en bug fixes
 Zorgen dat spraakcommandos makkelijk aan te passen zijn
 poster
 documentatie
+
+[b3, b3. b3, b3, b3][b3, b3. b3, b3, b3][e4, e4, e4, e4, e4][d4, d4, d4, d4, d4]a3[b3, b3. b3, b3, b3][b3, b3. b3, b3, b3]e4[b3, b3, b3, b3, b3]
+C3 [G3, F#3, G3, F#3, G3] D#3, C3
+C3, D#3, G3, G#3,  D#3, G#3, A#3, [G3, G#3, G3, G#3, G3]
+[C4, B#3, A3, F3], G3 [G3, D4] C4, B#3, A3, [A3, A3], C4, [B#3, A3], G3, [B#4, A4, B#4, A4, B#4]
