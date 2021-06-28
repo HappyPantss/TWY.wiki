@@ -420,12 +420,18 @@ B4 A4 B4 D5 C5 B4 G4
 Tijdens dit gesprek wilden we onze eerste versie van het prototype laten zien. Het begon eindelijk ergens op te lijken en we waren erg trots. Helaas Meldden Joost en Max zich af, 10 minuten voor de afgesproken tijd. Vervelend, want we hadden veel gehad aan hun feedback!
 
 # Week 5
+## Quarantaine
+In het weekend werd mijn huisgenoot positief getest op Corona. Ik ben bij hem uit de buurt gebleven, maar werd maandag toch aangestoken. Hierdoor heb ik deze week weinig kunnen doen en omdat ik in quarantaine moest kon ik sowieso niet bij de expositie zijn. Ik heb nog een aantal keer met de jongens gebeld om te kijken hoe het ervoor stond en of ik nog iets kon doen. Lang achter een scherm zitten kon ik niet, maar we hadden nog een aantal melodiën nodig en dat lukte wel met mijn keyboard:
+
+[b3, b3. b3, b3, b3][b3, b3. b3, b3, b3][e4, e4, e4, e4, e4][d4, d4, d4, d4, d4]a3[b3, b3. b3, b3, b3][b3, b3. b3, b3, b3]e4[b3, b3, b3, b3, b3]
+
+C3 [G3, F#3, G3, F#3, G3] D#3, C3
+
+C3, D#3, G3, G#3,  D#3, G#3, A#3, [G3, G#3, G3, G#3, G3]
+
+[C4, B#3, A3, F3], G3 [G3, D4] C4, B#3, A3, [A3, A3], C4, [B#3, A3], G3, [B#4, A4, B#4, A4, B#4]
+
 styling en bug fixes
 Zorgen dat spraakcommandos makkelijk aan te passen zijn
 poster
 documentatie
-
-[b3, b3. b3, b3, b3][b3, b3. b3, b3, b3][e4, e4, e4, e4, e4][d4, d4, d4, d4, d4]a3[b3, b3. b3, b3, b3][b3, b3. b3, b3, b3]e4[b3, b3, b3, b3, b3]
-C3 [G3, F#3, G3, F#3, G3] D#3, C3
-C3, D#3, G3, G#3,  D#3, G#3, A#3, [G3, G#3, G3, G#3, G3]
-[C4, B#3, A3, F3], G3 [G3, D4] C4, B#3, A3, [A3, A3], C4, [B#3, A3], G3, [B#4, A4, B#4, A4, B#4]
