@@ -45,3 +45,4 @@ Tijdens dit project hebben we weinig gedaan aan Browser Technologies, omdat acce
 Voor ons project hoefden we geen socket te gebruiken, dus hebben we niet veel gedaan wat met dit vak te maken had.
 
 ## Human Centred Design
+In het begin hadden we ook een manier om typend text te versturen. Dit hebben wij eruit gehaald, omdat het wel de bedoeling is dat je echt gaat praten met TWY. We waren bang dat mensen meteen zouden gaan typen, zonder het microfoontje te gebruiken. Achteraf zou ik ook een manier maken om typend tekst te kunnen versturen, voor het geval dat de gebruiker in een ruimte zit met veel lawaai.
