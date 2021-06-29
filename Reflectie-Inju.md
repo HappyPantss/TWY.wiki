@@ -1,4 +1,4 @@
-# Korte reflectie
+# Grootste persoonlijke ontwikkeling
 Tijdens dit project heb ik geleerd hoe je goed in teamverband kunt werken. Ik heb normaal gesproken veel moeite met samenwerken, omdat ik vind dat ik een logische kijk op dingen heb. Wanneer je met code werkt is dit belangrijk en daarom wil ik dingen graag op mijn manier doen. Sergio en Merlijn hebben dit goed ondersteund door mij mijn gang te laten gaan met coderen. Natuurlijk hadden zij wel eens kritiek, vaak goeie punten waar ik mee verder kon.
 
 Ik ben trots op de samenwerking binnen dit team, omdat er goed gecommuniceerd werd en er veel motivatie aanwezig was. Ik vind dit een belangrijke mijlpaal, omdat ik deze skills kan gebruiken voor mijn stage volgend jaar.
@@ -34,3 +34,8 @@ Ik heb tijdens dit project een chatbot gemaakt in vanilla javascript. Dit had ik
 
 ## CSS to the Rescue
 Ik heb tijdens dit project weinig gedaan in CSS en vooral gewerkt in HTML en Javascript. Tijdens het vak CSS to the Rescue leerden we ook iets anders dan alleen CSS; waarom is elke website tegenwoordig zo saai? Door alle voorbeelden werd ik geïnspireerd om zelf ook eens wat gekker te doen met mijn designs. Daarom heb ik veel geëxperimenteerd met designs en ideeën, om te kijken of de opdrachtgever hier iets aan had. We kregen van onze opdrachtgever veel vrijheid, waardoor we onze creativiteit konden gebruiken in het eindproduct.
+
+## Progressive Web App
+Het vak PWA leerde ons over het gebruiken van packages en werken op een server. Het gebruik maken van packages was nodig voor de muziek, omdat vanilla Javascript dit niet goed genoeg ondersteunde. Helaas hebben wij niks met een server gedaan en ook geen service-worker toegevoegd. De voornaamste reden hiervoor is dat we net te weinig tijd hadden voor het eindproduct.
+
+## 
