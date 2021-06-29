@@ -36,6 +36,12 @@ Ik heb tijdens dit project een chatbot gemaakt in vanilla javascript. Dit had ik
 Ik heb tijdens dit project weinig gedaan in CSS en vooral gewerkt in HTML en Javascript. Tijdens het vak CSS to the Rescue leerden we ook iets anders dan alleen CSS; waarom is elke website tegenwoordig zo saai? Door alle voorbeelden werd ik geïnspireerd om zelf ook eens wat gekker te doen met mijn designs. Daarom heb ik veel geëxperimenteerd met designs en ideeën, om te kijken of de opdrachtgever hier iets aan had. We kregen van onze opdrachtgever veel vrijheid, waardoor we onze creativiteit konden gebruiken in het eindproduct.
 
 ## Progressive Web App
-Het vak PWA leerde ons over het gebruiken van packages en werken op een server. Het gebruik maken van packages was nodig voor de muziek, omdat vanilla Javascript dit niet goed genoeg ondersteunde. Helaas hebben wij niks met een server gedaan en ook geen service-worker toegevoegd. De voornaamste reden hiervoor is dat we net te weinig tijd hadden voor het eindproduct.
+Het vak PWA leerde ons over het gebruiken van packages en werken op een server. Het gebruik maken van packages was nodig voor de muziek, omdat vanilla Javascript dit niet goed genoeg ondersteunde. Helaas hebben wij niks met een server gedaan en ook geen service-worker toegevoegd. De voornaamste reden hiervoor is dat we net te weinig tijd hadden voor het eindproduct. Dit is op zich wel jammer, want we wilden ook nog een database toevoegen. Een database zou een grote rol kunnen spelen in het opslaan van  beats, muziek en instrumenten. De applicatie is nu nog klein genoeg om te werken zonder database.
 
-## 
+## Browser Technologies
+Tijdens dit project hebben we weinig gedaan aan Browser Technologies, omdat accessibility een luxe is waar we geen tijd voor hadden. Wat we wel konden doen was semantische code schrijven en zorgen dat onze website werkt zonder CSS. Onze website werkt niet zonder Javascript, omdat we deze taal gebruiken voor alles wat we doen binnen onze applicatie. Als we onze applicatie zouden willen laten werken zonder Javascript hadden we een server moeten toevoegen.
+
+## Real-Time Web
+Voor ons project hoefden we geen socket te gebruiken, dus hebben we niet veel gedaan wat met dit vak te maken had.
+
+## Human Centred Design
