@@ -22,4 +22,7 @@ Ik heb dit leerdoel niet behaald. Hierbij wil ik wel zeggen dat het leerdoel sle
 ## Doelstelling 3
 **Aan het eind van de minor wil ik de repository zo volledig mogelijk hebben. Hierbij hoort een uitgebreide readme, goed gedocumenteerde wiki en visueel prettig voor het oog.**
 
-# 
+Ik heb dit leerdoel behaald. Ik ben trots op hoe onze repository ervoor staat; We hebben een uitgebreide readme en onze wiki is ook behoorlijk volledig. Er is een link naar onze applicatie en we leggen uit hoe het werkt en wat het doet. Wat we eventueel nog hadden kunnen toevoegen is meer documentatie, maar dat zou de kwaliteit van de applicatie schaden, omdat we dan minder tijd hadden.
+
+# Wat heb ik geleerd?
+Ik heb veel geleerd tijdens dit project. Ik hield sowieso al van muziek, maar heb dit nooit gebruik in combinatie met code. Ik ben enthousiast geworden van het canvas element, omdat je hier leuke dingen mee kunt doen. Ik hield vroeger van strakke simpele designs, maar nu wil ik graag iets origineels en nieuws ontwerpen. Ik heb dankzij dit project ook het idee dat ik dat daadwerkelijk kan. Ik ben zelfverzekerder geworden van mijn skills als frontender en werken binnen een team 
