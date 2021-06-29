@@ -31,3 +31,6 @@ Aan het begin hebben we een opdracht gekregen die wij niet waar konden maken. Na
 # Hoe hebben de vakken van de minor mij geholpen tijdens dit project?
 ## Web App from Scratch
 Ik heb tijdens dit project een chatbot gemaakt in vanilla javascript. Dit had ik niet gekund zonder enig verstand van Javascript, die ik nog niet had toen ik begon aan de minor. Nu het kwartje was gevallen kon ik gemakkelijk een chatbot coderen die reageert op bepaalde woorden.
+
+## CSS to the Rescue
+Ik heb tijdens dit project weinig gedaan in CSS en vooral gewerkt in HTML en Javascript. Tijdens het vak CSS to the Rescue leerden we ook iets anders dan alleen CSS; waarom is elke website tegenwoordig zo saai? Door alle voorbeelden werd ik geïnspireerd om zelf ook eens wat gekker te doen met mijn designs. Daarom heb ik veel geëxperimenteerd met designs en ideeën, om te kijken of de opdrachtgever hier iets aan had. We kregen van onze opdrachtgever veel vrijheid, waardoor we onze creativiteit konden gebruiken in het eindproduct.
