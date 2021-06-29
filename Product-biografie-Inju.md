@@ -414,7 +414,8 @@ live_loop :drums do
   sleep 2
 end
 ```
-
+Ook gaf Joost een week geleden de suggestie om inspiratie te halen uit het spel Cyber Punk. Ik had online deze styleguide gevonden waar wij onze inspiratie vandaan konden halen.
+![Image of CyberPunk styleguide]()
 
 # Week 4
 
