@@ -5,7 +5,7 @@
 3. [Week 3](https://github.com/HappyPantss/TWY/wiki/Product-biografie-Inju#week-3)
 4. [Week 4](https://github.com/HappyPantss/TWY/wiki/Product-biografie-Inju#week-4)
 5. [Week 5](https://github.com/HappyPantss/TWY/wiki/Product-biografie-Inju#week-5)
-
+![](https://cdnb.artstation.com/p/assets/images/images/024/545/121/large/ahmx-ajmal-2.jpg?1582754865)
 # Week 1
 
 ## Introductie
