@@ -415,7 +415,7 @@ live_loop :drums do
 end
 ```
 Ook gaf Joost een week geleden de suggestie om inspiratie te halen uit het spel Cyber Punk. Ik had online deze styleguide gevonden waar wij onze inspiratie vandaan konden halen.
-![Image of CyberPunk styleguide]()
+![Image of CyberPunk styleguide](https://www.google.com/url?sa=i&url=https%3A%2F%2Fahmadajmal.artstation.com%2Fprojects%2F8lxaWG&psig=AOvVaw0Tb1Taa6bU7Xn5C-p4e4Wu&ust=1625053516254000&source=images&cd=vfe&ved=0CAoQjRxqFwoTCKihxp_ivPECFQAAAAAdAAAAABAD)
 
 # Week 4
 
