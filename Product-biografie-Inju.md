@@ -5,7 +5,7 @@
 3. [Week 3](https://github.com/HappyPantss/TWY/wiki/Product-biografie-Inju#week-3)
 4. [Week 4](https://github.com/HappyPantss/TWY/wiki/Product-biografie-Inju#week-4)
 5. [Week 5](https://github.com/HappyPantss/TWY/wiki/Product-biografie-Inju#week-5)
-![](https://cdnb.artstation.com/p/assets/images/images/024/545/121/large/ahmx-ajmal-2.jpg?1582754865)
+
 # Week 1
 
 ## Introductie
@@ -415,7 +415,7 @@ live_loop :drums do
 end
 ```
 Ook gaf Joost een week geleden de suggestie om inspiratie te halen uit het spel Cyber Punk. Ik had online deze styleguide gevonden waar wij onze inspiratie vandaan konden halen.
-![Image of CyberPunk styleguide](https://www.google.com/url?sa=i&url=https%3A%2F%2Fahmadajmal.artstation.com%2Fprojects%2F8lxaWG&psig=AOvVaw0Tb1Taa6bU7Xn5C-p4e4Wu&ust=1625053516254000&source=images&cd=vfe&ved=0CAoQjRxqFwoTCKihxp_ivPECFQAAAAAdAAAAABAD)
+![Image of CyberPunk styleguide](https://cdnb.artstation.com/p/assets/images/images/024/545/121/large/ahmx-ajmal-2.jpg?1582754865)
 
 # Week 4
 
