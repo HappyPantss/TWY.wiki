@@ -9,4 +9,9 @@ In de eerste week hebben we een aantal leerdoelen opgesteld, om aan het einde te
 2. Aan het eind van de minor wil ik basiskennis hebben van een nieuwe, voor mij nog onbekende framework, zodat ik mijn skillset kan aanvullen.
 3. Aan het eind van de minor wil ik de repository zo volledig mogelijk hebben. Hierbij hoort een uitgebreide readme, goed gedocumenteerde wiki en visueel prettig voor het oog.
 
+## Doelstelling 1
+**Aan het eind van de minor wil ik comfortabel zijn met de git commands, zodat ik zonder problemen in teamverband kan samenwerken. Dit doel is behaald wanneer ik de commands net zo goed beheers als de visuele windows verkenner.**
+
+Filler tekst
+
 # 
