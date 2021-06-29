@@ -27,3 +27,7 @@ Ik heb dit leerdoel behaald. Ik ben trots op hoe onze repository ervoor staat; W
 # Wat heb ik geleerd?
 Ik heb veel geleerd tijdens dit project. Ik hield sowieso al van muziek, maar heb dit nooit gebruik in combinatie met code. Ik ben enthousiast geworden van het canvas element, omdat je hier leuke dingen mee kunt doen. Ik hield vroeger van strakke simpele designs, maar nu wil ik graag iets origineels en nieuws ontwerpen. Ik heb dankzij dit project ook het idee dat ik dat daadwerkelijk kan. Ik ben zelfverzekerder geworden van mijn skills als frontender en werken binnen een team.
 Aan het begin hebben we een opdracht gekregen die wij niet waar konden maken. Na een gesprek met Vasilis en een gesprek met Yuri hebben we de opdracht gevormd naar iets dat wel mogelijk was voor ons. Ik heb hieruit geleerd dat de klant niet altijd weet wat hij/zij precies wilt en dat je de opdracht best kunt aanpassen naar iets dat wel mogelijk is. In dit geval was de klant blijer met het resultaat dan wat ze voor het eerst voorstelde.
+
+# Hoe hebben de vakken van de minor mij geholpen tijdens dit project?
+## Web App from Scratch
+Ik heb tijdens dit project een chatbot gemaakt in vanilla javascript. Dit had ik niet gekund zonder enig verstand van Javascript, die ik nog niet had toen ik begon aan de minor. Nu het kwartje was gevallen kon ik gemakkelijk een chatbot coderen die reageert op bepaalde woorden.
